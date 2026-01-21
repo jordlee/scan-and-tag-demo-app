@@ -1,0 +1,1746 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Machine>AMSNAGM0FR64L</Machine>
+    <WindowsUser>7000040142</WindowsUser>
+    <TargetPlatformIdentifier>Windows</TargetPlatformIdentifier>
+    <TargetOsVersion>10.0</TargetOsVersion>
+    <TargetOsDescription>Windows 10.0</TargetOsDescription>
+    <SolutionConfiguration>Release|x64</SolutionConfiguration>
+    <PackageArchitecture>x64</PackageArchitecture>
+    <PackageIdentityName>04f8772a-ba2c-4662-8cff-d3c4da96f876</PackageIdentityName>
+    <PackageIdentityPublisher>CN=7000040142</PackageIdentityPublisher>
+    <IntermediateOutputPath>C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\</IntermediateOutputPath>
+    <RemoteDeploymentType>CopyToDevice</RemoteDeploymentType>
+    <PackageRegistrationPath></PackageRegistrationPath>
+    <RemoveNonLayoutFiles>false</RemoveNonLayoutFiles>
+    <DeployOptionalPackages>false</DeployOptionalPackages>
+    <WindowsSdkPath>C:\Program Files %28x86%29\Windows Kits\10\</WindowsSdkPath>
+    <LayoutDir>C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\bin\x64\Release\net8.0-windows10.0.19041.0\win-x64\AppX</LayoutDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <AppXManifest Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\bin\x64\Release\net8.0-windows10.0.19041.0\win-x64\AppxManifest.xml">
+      <PackagePath>AppxManifest.xml</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+    </AppXManifest>
+  </ItemGroup>
+  <ItemGroup>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\bin\x64\Release\net8.0-windows10.0.19041.0\win-x64\resources.pri">
+      <PackagePath>resources.pri</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\bin\x64\Release\net8.0-windows10.0.19041.0\win-x64\ExifToolApp.runtimeconfig.json">
+      <PackagePath>ExifToolApp.runtimeconfig.json</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\apphost.exe">
+      <PackagePath>ExifToolApp.exe</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool.exe">
+      <PackagePath>exiftool.exe</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\exiftool.pl">
+      <PackagePath>exiftool_files\exiftool.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\libgcc_s_seh-1.dll">
+      <PackagePath>exiftool_files\libgcc_s_seh-1.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\liblzma-5__.dll">
+      <PackagePath>exiftool_files\liblzma-5__.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\libstdc++-6.dll">
+      <PackagePath>exiftool_files\libstdc++-6.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\libwinpthread-1.dll">
+      <PackagePath>exiftool_files\libwinpthread-1.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip\Archive.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip\Archive.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip\DirectoryMember.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip\DirectoryMember.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip\FileMember.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip\FileMember.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip\Member.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip\Member.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip\NewFileMember.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip\NewFileMember.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip\StringMember.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip\StringMember.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip\ZipFileMember.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip\ZipFileMember.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\AutoLoader.pm">
+      <PackagePath>exiftool_files\lib\AutoLoader.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\autouse.pm">
+      <PackagePath>exiftool_files\lib\autouse.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\B\B.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\B\B.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Compress\Raw\Bzip2\Bzip2.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Compress\Raw\Bzip2\Bzip2.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Compress\Raw\Lzma\autosplit.ix">
+      <PackagePath>exiftool_files\lib\auto\Compress\Raw\Lzma\autosplit.ix</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Compress\Raw\Lzma\Lzma.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Compress\Raw\Lzma\Lzma.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Compress\Raw\Zlib\Zlib.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Compress\Raw\Zlib\Zlib.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\CryptX\CryptX.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\CryptX\CryptX.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Cwd\Cwd.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Cwd\Cwd.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Data\Dumper\Dumper.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Data\Dumper\Dumper.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Digest\MD5\MD5.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Digest\MD5\MD5.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Digest\SHA\SHA.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Digest\SHA\SHA.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Encode\Encode.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Encode\Encode.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Fcntl\Fcntl.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Fcntl\Fcntl.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\File\Glob\Glob.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\File\Glob\Glob.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\IO\Compress\Brotli\Brotli.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\IO\Compress\Brotli\Brotli.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\IO\IO.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\IO\IO.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\List\Util\Util.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\List\Util\Util.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Math\BigInt\FastCalc\FastCalc.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Math\BigInt\FastCalc\FastCalc.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Math\BigInt\GMP\GMP.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Math\BigInt\GMP\GMP.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\MIME\Base64\Base64.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\MIME\Base64\Base64.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\mro\mro.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\mro\mro.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\PerlIO\scalar\scalar.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\PerlIO\scalar\scalar.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\POSIX\POSIX.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\POSIX\POSIX.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\re\re.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\re\re.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Socket\Socket.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Socket\Socket.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Storable\Storable.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Storable\Storable.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Time\HiRes\HiRes.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Time\HiRes\HiRes.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Time\Piece\Piece.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Time\Piece\Piece.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Unicode\LineBreak\LineBreak.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Unicode\LineBreak\LineBreak.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Win32API\File\File.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Win32API\File\File.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Win32\API\API.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Win32\API\API.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Win32\FindFile\FindFile.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Win32\FindFile\FindFile.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Win32\Win32.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Win32\Win32.xs.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\B.pm">
+      <PackagePath>exiftool_files\lib\B.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\base.pm">
+      <PackagePath>exiftool_files\lib\base.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Benchmark.pm">
+      <PackagePath>exiftool_files\lib\Benchmark.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\bytes.pm">
+      <PackagePath>exiftool_files\lib\bytes.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\bytes_heavy.pl">
+      <PackagePath>exiftool_files\lib\bytes_heavy.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\B\Deparse.pm">
+      <PackagePath>exiftool_files\lib\B\Deparse.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Carp.pm">
+      <PackagePath>exiftool_files\lib\Carp.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Class\Struct.pm">
+      <PackagePath>exiftool_files\lib\Class\Struct.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Compress\Raw\Bzip2.pm">
+      <PackagePath>exiftool_files\lib\Compress\Raw\Bzip2.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Compress\Raw\Lzma.pm">
+      <PackagePath>exiftool_files\lib\Compress\Raw\Lzma.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Compress\Raw\Zlib.pm">
+      <PackagePath>exiftool_files\lib\Compress\Raw\Zlib.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Compress\Zlib.pm">
+      <PackagePath>exiftool_files\lib\Compress\Zlib.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Config.pm">
+      <PackagePath>exiftool_files\lib\Config.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Config_git.pl">
+      <PackagePath>exiftool_files\lib\Config_git.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Config_heavy.pl">
+      <PackagePath>exiftool_files\lib\Config_heavy.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\constant.pm">
+      <PackagePath>exiftool_files\lib\constant.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\CPAN\Config.pm">
+      <PackagePath>exiftool_files\lib\CPAN\Config.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\CryptX.pm">
+      <PackagePath>exiftool_files\lib\CryptX.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Cwd.pm">
+      <PackagePath>exiftool_files\lib\Cwd.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Data\Dumper.pm">
+      <PackagePath>exiftool_files\lib\Data\Dumper.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Digest\base.pm">
+      <PackagePath>exiftool_files\lib\Digest\base.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Digest\MD5.pm">
+      <PackagePath>exiftool_files\lib\Digest\MD5.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Digest\Perl\MD5.pm">
+      <PackagePath>exiftool_files\lib\Digest\Perl\MD5.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Digest\SHA.pm">
+      <PackagePath>exiftool_files\lib\Digest\SHA.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\DynaLoader.pm">
+      <PackagePath>exiftool_files\lib\DynaLoader.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Encode.pm">
+      <PackagePath>exiftool_files\lib\Encode.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Encode\Alias.pm">
+      <PackagePath>exiftool_files\lib\Encode\Alias.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Encode\Config.pm">
+      <PackagePath>exiftool_files\lib\Encode\Config.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Encode\Encoding.pm">
+      <PackagePath>exiftool_files\lib\Encode\Encoding.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Encode\MIME\Name.pm">
+      <PackagePath>exiftool_files\lib\Encode\MIME\Name.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Errno.pm">
+      <PackagePath>exiftool_files\lib\Errno.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Exporter.pm">
+      <PackagePath>exiftool_files\lib\Exporter.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Exporter\Heavy.pm">
+      <PackagePath>exiftool_files\lib\Exporter\Heavy.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\ExtUtils\Command.pm">
+      <PackagePath>exiftool_files\lib\ExtUtils\Command.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\ExtUtils\Command\MM.pm">
+      <PackagePath>exiftool_files\lib\ExtUtils\Command\MM.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Fcntl.pm">
+      <PackagePath>exiftool_files\lib\Fcntl.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\feature.pm">
+      <PackagePath>exiftool_files\lib\feature.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\FileHandle.pm">
+      <PackagePath>exiftool_files\lib\FileHandle.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Basename.pm">
+      <PackagePath>exiftool_files\lib\File\Basename.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Copy.pm">
+      <PackagePath>exiftool_files\lib\File\Copy.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Find.pm">
+      <PackagePath>exiftool_files\lib\File\Find.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Glob.pm">
+      <PackagePath>exiftool_files\lib\File\Glob.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\GlobMapper.pm">
+      <PackagePath>exiftool_files\lib\File\GlobMapper.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\Darwin.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\Darwin.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\Darwin\Carbon.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\Darwin\Carbon.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\Darwin\Cocoa.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\Darwin\Cocoa.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\Driver.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\Driver.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\FreeDesktop.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\FreeDesktop.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\MacOS9.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\MacOS9.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\Test.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\Test.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\Unix.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\Unix.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\Windows.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\Windows.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Path.pm">
+      <PackagePath>exiftool_files\lib\File\Path.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\RandomAccess.pm">
+      <PackagePath>exiftool_files\lib\File\RandomAccess.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\RandomAccess.pod">
+      <PackagePath>exiftool_files\lib\File\RandomAccess.pod</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Spec.pm">
+      <PackagePath>exiftool_files\lib\File\Spec.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Spec\Unix.pm">
+      <PackagePath>exiftool_files\lib\File\Spec\Unix.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Spec\Win32.pm">
+      <PackagePath>exiftool_files\lib\File\Spec\Win32.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\stat.pm">
+      <PackagePath>exiftool_files\lib\File\stat.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Temp.pm">
+      <PackagePath>exiftool_files\lib\File\Temp.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Which.pm">
+      <PackagePath>exiftool_files\lib\File\Which.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool.pod">
+      <PackagePath>exiftool_files\lib\Image\ExifTool.pod</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\7Z.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\7Z.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\AAC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\AAC.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\AES.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\AES.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\AFCP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\AFCP.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\AIFF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\AIFF.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\APE.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\APE.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\APP12.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\APP12.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Apple.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Apple.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ASF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ASF.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Audible.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Audible.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\BigTIFF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\BigTIFF.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\BMP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\BMP.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\BPG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\BPG.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\BuildTagLookup.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\BuildTagLookup.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\BZZ.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\BZZ.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Canon.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Canon.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\CanonCustom.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\CanonCustom.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\CanonRaw.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\CanonRaw.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\CanonVRD.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\CanonVRD.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\CaptureOne.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\CaptureOne.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Casio.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Casio.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\CBOR.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\CBOR.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Arabic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Arabic.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Baltic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Baltic.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Cyrillic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Cyrillic.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\DOSCyrillic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\DOSCyrillic.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\DOSLatin1.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\DOSLatin1.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\DOSLatinUS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\DOSLatinUS.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Greek.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Greek.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Hebrew.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Hebrew.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\JIS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\JIS.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Latin.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Latin.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Latin2.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Latin2.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacArabic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacArabic.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacChineseCN.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacChineseCN.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacChineseTW.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacChineseTW.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacCroatian.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacCroatian.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacCyrillic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacCyrillic.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacGreek.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacGreek.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacHebrew.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacHebrew.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacIceland.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacIceland.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacJapanese.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacJapanese.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacKorean.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacKorean.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacLatin2.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacLatin2.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacRoman.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacRoman.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacRomanian.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacRomanian.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacRSymbol.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacRSymbol.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacThai.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacThai.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacTurkish.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacTurkish.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\PDFDoc.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\PDFDoc.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\ShiftJIS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\ShiftJIS.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Symbol.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Symbol.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Thai.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Thai.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Turkish.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Turkish.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Vietnam.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Vietnam.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\DarwinCore.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\DarwinCore.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\DICOM.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\DICOM.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\DJI.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\DJI.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\DjVu.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\DjVu.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\DNG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\DNG.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\DPX.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\DPX.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\DV.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\DV.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\EXE.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\EXE.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Exif.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Exif.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\FITS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\FITS.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Fixup.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Fixup.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\FLAC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\FLAC.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Flash.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Flash.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\FlashPix.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\FlashPix.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\FLIF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\FLIF.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\FLIR.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\FLIR.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Font.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Font.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\FotoStation.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\FotoStation.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\FujiFilm.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\FujiFilm.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\GE.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\GE.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Geolocation.dat">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Geolocation.dat</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Geolocation.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Geolocation.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Geotag.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Geotag.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\GeoTiff.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\GeoTiff.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\GIF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\GIF.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\GIMP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\GIMP.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\GM.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\GM.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\GoPro.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\GoPro.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\GPS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\GPS.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\H264.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\H264.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\HP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\HP.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\HTML.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\HTML.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\HtmlDump.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\HtmlDump.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ICC_Profile.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ICC_Profile.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ICO.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ICO.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ID3.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ID3.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Import.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Import.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\InDesign.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\InDesign.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\InfiRay.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\InfiRay.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\IPTC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\IPTC.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ISO.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ISO.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ITC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ITC.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\iWork.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\iWork.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\JPEG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\JPEG.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Jpeg2000.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Jpeg2000.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\JPEGDigest.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\JPEGDigest.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\JSON.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\JSON.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\JVC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\JVC.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Kodak.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Kodak.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\KyoceraRaw.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\KyoceraRaw.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\cs.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\cs.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\de.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\de.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\en_ca.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\en_ca.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\en_gb.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\en_gb.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\es.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\es.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\fi.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\fi.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\fr.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\fr.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\it.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\it.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\ja.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\ja.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\ko.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\ko.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\nl.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\nl.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\pl.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\pl.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\ru.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\ru.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\sk.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\sk.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\sv.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\sv.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\tr.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\tr.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\zh_cn.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\zh_cn.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\zh_tw.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\zh_tw.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Leaf.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Leaf.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\LIF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\LIF.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\LigoGPS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\LigoGPS.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\LNK.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\LNK.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lytro.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lytro.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\M2TS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\M2TS.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MacOS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MacOS.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MakerNotes.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MakerNotes.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Matroska.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Matroska.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Microsoft.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Microsoft.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MIE.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MIE.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MIEUnits.pod">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MIEUnits.pod</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MIFF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MIFF.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Minolta.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Minolta.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MinoltaRaw.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MinoltaRaw.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MISB.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MISB.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MNG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MNG.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MOI.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MOI.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Motorola.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Motorola.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MPC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MPC.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MPEG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MPEG.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MPF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MPF.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MRC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MRC.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MWG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MWG.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MXF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MXF.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Nikon.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Nikon.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\NikonCapture.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\NikonCapture.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\NikonCustom.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\NikonCustom.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\NikonSettings.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\NikonSettings.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Nintendo.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Nintendo.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Ogg.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Ogg.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Olympus.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Olympus.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\OOXML.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\OOXML.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\OpenEXR.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\OpenEXR.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Opus.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Opus.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Other.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Other.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Palm.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Palm.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Panasonic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Panasonic.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PanasonicRaw.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PanasonicRaw.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Parrot.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Parrot.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PCAP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PCAP.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PCX.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PCX.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PDF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PDF.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Pentax.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Pentax.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PGF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PGF.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PhaseOne.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PhaseOne.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PhotoCD.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PhotoCD.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PhotoMechanic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PhotoMechanic.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Photoshop.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Photoshop.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PICT.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PICT.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PLIST.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PLIST.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Plot.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Plot.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PLUS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PLUS.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PNG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PNG.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PostScript.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PostScript.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PPM.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PPM.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PrintIM.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PrintIM.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Protobuf.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Protobuf.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PSP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PSP.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Qualcomm.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Qualcomm.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\QuickTime.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\QuickTime.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\QuickTimeStream.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\QuickTimeStream.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Radiance.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Radiance.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Rawzor.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Rawzor.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\README">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\README</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Real.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Real.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Reconyx.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Reconyx.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Red.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Red.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Ricoh.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Ricoh.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\RIFF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\RIFF.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\RSRC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\RSRC.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\RTF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\RTF.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Samsung.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Samsung.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Sanyo.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Sanyo.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Scalado.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Scalado.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Shift.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Shift.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Shortcuts.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Shortcuts.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Sigma.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Sigma.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\SigmaRaw.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\SigmaRaw.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Sony.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Sony.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\SonyIDC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\SonyIDC.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Stim.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Stim.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\TagInfoXML.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\TagInfoXML.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\TagLookup.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\TagLookup.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\TagNames.pod">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\TagNames.pod</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Text.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Text.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Theora.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Theora.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Torrent.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Torrent.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Trailer.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Trailer.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Unknown.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Unknown.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Validate.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Validate.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\VCard.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\VCard.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Vorbis.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Vorbis.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WPG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WPG.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WriteCanonRaw.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WriteCanonRaw.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WriteExif.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WriteExif.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WriteIPTC.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WriteIPTC.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WritePDF.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WritePDF.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WritePhotoshop.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WritePhotoshop.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WritePNG.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WritePNG.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WritePostScript.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WritePostScript.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WriteQuickTime.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WriteQuickTime.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Writer.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Writer.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WriteRIFF.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WriteRIFF.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WriteXMP.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WriteXMP.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WTV.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WTV.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\XISF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\XISF.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\XMP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\XMP.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\XMP2.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\XMP2.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\XMPStruct.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\XMPStruct.pl</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ZIP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ZIP.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ZISRAW.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ZISRAW.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\integer.pm">
+      <PackagePath>exiftool_files\lib\integer.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO.pm">
+      <PackagePath>exiftool_files\lib\IO.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Adapter\Bzip2.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Adapter\Bzip2.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Adapter\Deflate.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Adapter\Deflate.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Base.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Base.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Base\Common.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Base\Common.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Brotli.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Brotli.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Bzip2.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Bzip2.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Gzip.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Gzip.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Gzip\Constants.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Gzip\Constants.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\RawDeflate.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\RawDeflate.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Zlib\Extra.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Zlib\Extra.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Dir.pm">
+      <PackagePath>exiftool_files\lib\IO\Dir.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\File.pm">
+      <PackagePath>exiftool_files\lib\IO\File.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Handle.pm">
+      <PackagePath>exiftool_files\lib\IO\Handle.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Pipe.pm">
+      <PackagePath>exiftool_files\lib\IO\Pipe.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Seekable.pm">
+      <PackagePath>exiftool_files\lib\IO\Seekable.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Select.pm">
+      <PackagePath>exiftool_files\lib\IO\Select.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Socket.pm">
+      <PackagePath>exiftool_files\lib\IO\Socket.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Socket\INET.pm">
+      <PackagePath>exiftool_files\lib\IO\Socket\INET.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Socket\UNIX.pm">
+      <PackagePath>exiftool_files\lib\IO\Socket\UNIX.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\String.pm">
+      <PackagePath>exiftool_files\lib\IO\String.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Uncompress\Adapter\Inflate.pm">
+      <PackagePath>exiftool_files\lib\IO\Uncompress\Adapter\Inflate.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Uncompress\Base.pm">
+      <PackagePath>exiftool_files\lib\IO\Uncompress\Base.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Uncompress\Brotli.pm">
+      <PackagePath>exiftool_files\lib\IO\Uncompress\Brotli.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Uncompress\Gunzip.pm">
+      <PackagePath>exiftool_files\lib\IO\Uncompress\Gunzip.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Uncompress\RawInflate.pm">
+      <PackagePath>exiftool_files\lib\IO\Uncompress\RawInflate.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\List\Util.pm">
+      <PackagePath>exiftool_files\lib\List\Util.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\locale.pm">
+      <PackagePath>exiftool_files\lib\locale.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigFloat.pm">
+      <PackagePath>exiftool_files\lib\Math\BigFloat.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigFloat\Trace.pm">
+      <PackagePath>exiftool_files\lib\Math\BigFloat\Trace.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigInt.pm">
+      <PackagePath>exiftool_files\lib\Math\BigInt.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigInt\Calc.pm">
+      <PackagePath>exiftool_files\lib\Math\BigInt\Calc.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigInt\FastCalc.pm">
+      <PackagePath>exiftool_files\lib\Math\BigInt\FastCalc.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigInt\GMP.pm">
+      <PackagePath>exiftool_files\lib\Math\BigInt\GMP.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigInt\Lib.pm">
+      <PackagePath>exiftool_files\lib\Math\BigInt\Lib.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigInt\LTM.pm">
+      <PackagePath>exiftool_files\lib\Math\BigInt\LTM.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigInt\Trace.pm">
+      <PackagePath>exiftool_files\lib\Math\BigInt\Trace.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\Complex.pm">
+      <PackagePath>exiftool_files\lib\Math\Complex.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\MIME\Base64.pm">
+      <PackagePath>exiftool_files\lib\MIME\Base64.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\MIME\Charset.pm">
+      <PackagePath>exiftool_files\lib\MIME\Charset.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\MIME\Charset\_Compat.pm">
+      <PackagePath>exiftool_files\lib\MIME\Charset\_Compat.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\mro.pm">
+      <PackagePath>exiftool_files\lib\mro.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\overload.pm">
+      <PackagePath>exiftool_files\lib\overload.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\overloading.pm">
+      <PackagePath>exiftool_files\lib\overloading.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\overload\numbers.pm">
+      <PackagePath>exiftool_files\lib\overload\numbers.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\parent.pm">
+      <PackagePath>exiftool_files\lib\parent.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\PerlIO.pm">
+      <PackagePath>exiftool_files\lib\PerlIO.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\PerlIO\scalar.pm">
+      <PackagePath>exiftool_files\lib\PerlIO\scalar.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Portable.pm">
+      <PackagePath>exiftool_files\lib\Portable.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Portable\Config.pm">
+      <PackagePath>exiftool_files\lib\Portable\Config.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Portable\CPAN.pm">
+      <PackagePath>exiftool_files\lib\Portable\CPAN.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Portable\FileSpec.pm">
+      <PackagePath>exiftool_files\lib\Portable\FileSpec.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Portable\HomeDir.pm">
+      <PackagePath>exiftool_files\lib\Portable\HomeDir.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Portable\LoadYaml.pm">
+      <PackagePath>exiftool_files\lib\Portable\LoadYaml.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Portable\minicpan.pm">
+      <PackagePath>exiftool_files\lib\Portable\minicpan.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\POSIX.pm">
+      <PackagePath>exiftool_files\lib\POSIX.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\re.pm">
+      <PackagePath>exiftool_files\lib\re.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Scalar\Util.pm">
+      <PackagePath>exiftool_files\lib\Scalar\Util.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\SelectSaver.pm">
+      <PackagePath>exiftool_files\lib\SelectSaver.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Socket.pm">
+      <PackagePath>exiftool_files\lib\Socket.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Storable.pm">
+      <PackagePath>exiftool_files\lib\Storable.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\strict.pm">
+      <PackagePath>exiftool_files\lib\strict.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Symbol.pm">
+      <PackagePath>exiftool_files\lib\Symbol.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Base.pm">
+      <PackagePath>exiftool_files\lib\TAP\Base.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\Base.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\Base.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\Color.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\Color.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\Console.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\Console.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\Console\ParallelSession.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\Console\ParallelSession.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\Console\Session.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\Console\Session.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\File.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\File.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\File\Session.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\File\Session.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\Session.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\Session.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Harness.pm">
+      <PackagePath>exiftool_files\lib\TAP\Harness.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Harness\Beyond.pod">
+      <PackagePath>exiftool_files\lib\TAP\Harness\Beyond.pod</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Harness\Env.pm">
+      <PackagePath>exiftool_files\lib\TAP\Harness\Env.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Object.pm">
+      <PackagePath>exiftool_files\lib\TAP\Object.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Aggregator.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Aggregator.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Grammar.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Grammar.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Iterator.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Iterator.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\IteratorFactory.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\IteratorFactory.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Iterator\Array.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Iterator\Array.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Iterator\Process.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Iterator\Process.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Iterator\Stream.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Iterator\Stream.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Multiplexer.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Multiplexer.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\ResultFactory.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\ResultFactory.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\Bailout.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\Bailout.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\Comment.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\Comment.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\Plan.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\Plan.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\Pragma.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\Pragma.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\Test.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\Test.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\Unknown.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\Unknown.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\Version.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\Version.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\YAML.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\YAML.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Scheduler.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Scheduler.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Scheduler\Job.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Scheduler\Job.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Scheduler\Spinner.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Scheduler\Spinner.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Source.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Source.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\SourceHandler.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\SourceHandler.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\SourceHandler\Executable.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\SourceHandler\Executable.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\SourceHandler\File.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\SourceHandler\File.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\SourceHandler\Handle.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\SourceHandler\Handle.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\SourceHandler\Perl.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\SourceHandler\Perl.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\SourceHandler\RawTAP.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\SourceHandler\RawTAP.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\YAMLish\Reader.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\YAMLish\Reader.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\YAMLish\Writer.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\YAMLish\Writer.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Term\Cap.pm">
+      <PackagePath>exiftool_files\lib\Term\Cap.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Builder.pm">
+      <PackagePath>exiftool_files\lib\Test\Builder.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Builder\Formatter.pm">
+      <PackagePath>exiftool_files\lib\Test\Builder\Formatter.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Builder\IO\Scalar.pm">
+      <PackagePath>exiftool_files\lib\Test\Builder\IO\Scalar.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Builder\Module.pm">
+      <PackagePath>exiftool_files\lib\Test\Builder\Module.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Builder\Tester.pm">
+      <PackagePath>exiftool_files\lib\Test\Builder\Tester.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Builder\Tester\Color.pm">
+      <PackagePath>exiftool_files\lib\Test\Builder\Tester\Color.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Builder\TodoDiag.pm">
+      <PackagePath>exiftool_files\lib\Test\Builder\TodoDiag.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Harness.pm">
+      <PackagePath>exiftool_files\lib\Test\Harness.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\More.pm">
+      <PackagePath>exiftool_files\lib\Test\More.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Simple.pm">
+      <PackagePath>exiftool_files\lib\Test\Simple.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Tester.pm">
+      <PackagePath>exiftool_files\lib\Test\Tester.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Tester\Capture.pm">
+      <PackagePath>exiftool_files\lib\Test\Tester\Capture.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Tester\CaptureRunner.pm">
+      <PackagePath>exiftool_files\lib\Test\Tester\CaptureRunner.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Tester\Delegate.pm">
+      <PackagePath>exiftool_files\lib\Test\Tester\Delegate.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Tutorial.pod">
+      <PackagePath>exiftool_files\lib\Test\Tutorial.pod</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\use\ok.pm">
+      <PackagePath>exiftool_files\lib\Test\use\ok.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Text\ParseWords.pm">
+      <PackagePath>exiftool_files\lib\Text\ParseWords.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Tie\Handle.pm">
+      <PackagePath>exiftool_files\lib\Tie\Handle.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Tie\Hash.pm">
+      <PackagePath>exiftool_files\lib\Tie\Hash.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Tie\StdHandle.pm">
+      <PackagePath>exiftool_files\lib\Tie\StdHandle.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Time\HiRes.pm">
+      <PackagePath>exiftool_files\lib\Time\HiRes.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Time\Local.pm">
+      <PackagePath>exiftool_files\lib\Time\Local.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Time\Piece.pm">
+      <PackagePath>exiftool_files\lib\Time\Piece.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Time\Seconds.pm">
+      <PackagePath>exiftool_files\lib\Time\Seconds.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Unicode\GCString.pm">
+      <PackagePath>exiftool_files\lib\Unicode\GCString.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Unicode\LineBreak.pm">
+      <PackagePath>exiftool_files\lib\Unicode\LineBreak.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Unicode\LineBreak\Constants.pm">
+      <PackagePath>exiftool_files\lib\Unicode\LineBreak\Constants.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\UNIVERSAL.pm">
+      <PackagePath>exiftool_files\lib\UNIVERSAL.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\utf8.pm">
+      <PackagePath>exiftool_files\lib\utf8.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\vars.pm">
+      <PackagePath>exiftool_files\lib\vars.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\warnings.pm">
+      <PackagePath>exiftool_files\lib\warnings.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\warnings\register.pm">
+      <PackagePath>exiftool_files\lib\warnings\register.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Win32.pm">
+      <PackagePath>exiftool_files\lib\Win32.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Win32API\File.pm">
+      <PackagePath>exiftool_files\lib\Win32API\File.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Win32API\File\cFile.pc">
+      <PackagePath>exiftool_files\lib\Win32API\File\cFile.pc</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Win32\API.pm">
+      <PackagePath>exiftool_files\lib\Win32\API.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Win32\API\Struct.pm">
+      <PackagePath>exiftool_files\lib\Win32\API\Struct.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Win32\API\Type.pm">
+      <PackagePath>exiftool_files\lib\Win32\API\Type.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Win32\FindFile.pm">
+      <PackagePath>exiftool_files\lib\Win32\FindFile.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\XSLoader.pm">
+      <PackagePath>exiftool_files\lib\XSLoader.pm</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\LICENSE">
+      <PackagePath>exiftool_files\LICENSE</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\Licenses_Strawberry_Perl.zip">
+      <PackagePath>exiftool_files\Licenses_Strawberry_Perl.zip</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\perl.exe">
+      <PackagePath>exiftool_files\perl.exe</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\perl532.dll">
+      <PackagePath>exiftool_files\perl532.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\readme_windows.txt">
+      <PackagePath>exiftool_files\readme_windows.txt</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\windows_exiftool.txt">
+      <PackagePath>exiftool_files\windows_exiftool.txt</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\Microsoft.DiaSymReader.Native.amd64.dll">
+      <PackagePath>Microsoft.DiaSymReader.Native.amd64.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\System.IO.Compression.Native.dll">
+      <PackagePath>System.IO.Compression.Native.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\clretwrc.dll">
+      <PackagePath>clretwrc.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\clrgc.dll">
+      <PackagePath>clrgc.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\clrjit.dll">
+      <PackagePath>clrjit.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\coreclr.dll">
+      <PackagePath>coreclr.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\createdump.exe">
+      <PackagePath>createdump.exe</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\hostfxr.dll">
+      <PackagePath>hostfxr.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\hostpolicy.dll">
+      <PackagePath>hostpolicy.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\mscordaccore.dll">
+      <PackagePath>mscordaccore.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\mscordaccore_amd64_amd64_8.0.1625.21506.dll">
+      <PackagePath>mscordaccore_amd64_amd64_8.0.1625.21506.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\mscordbi.dll">
+      <PackagePath>mscordbi.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\mscorrc.dll">
+      <PackagePath>mscorrc.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\msquic.dll">
+      <PackagePath>msquic.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.web.webview2\1.0.2903.40\runtimes\win-x64\native\WebView2Loader.dll">
+      <PackagePath>WebView2Loader.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\runtimes\win-x64\native\Microsoft.Windows.ApplicationModel.Background.UniversalBGTask.dll">
+      <PackagePath>Microsoft.Windows.ApplicationModel.Background.UniversalBGTask.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\runtimes\win-x64\native\Microsoft.WindowsAppRuntime.Bootstrap.dll">
+      <PackagePath>Microsoft.WindowsAppRuntime.Bootstrap.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.web.webview2\1.0.2903.40\runtimes\win-x64\native_uap\Microsoft.Web.WebView2.Core.dll">
+      <PackagePath>Microsoft.Web.WebView2.Core.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\linked\System.Collections.NonGeneric.dll">
+      <PackagePath>System.Collections.NonGeneric.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\linked\System.dll">
+      <PackagePath>System.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\CommunityToolkit.WinUI.UI.Controls.DataGrid.dll">
+      <PackagePath>CommunityToolkit.WinUI.UI.Controls.DataGrid.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\Microsoft.InteractiveExperiences.Projection.dll">
+      <PackagePath>Microsoft.InteractiveExperiences.Projection.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\Microsoft.WinUI.dll">
+      <PackagePath>Microsoft.WinUI.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\ExifToolApp.dll">
+      <PackagePath>ExifToolApp.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\Microsoft.Win32.Registry.dll">
+      <PackagePath>Microsoft.Win32.Registry.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Collections.Concurrent.dll">
+      <PackagePath>System.Collections.Concurrent.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Collections.Immutable.dll">
+      <PackagePath>System.Collections.Immutable.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Collections.dll">
+      <PackagePath>System.Collections.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.ComponentModel.Annotations.dll">
+      <PackagePath>System.ComponentModel.Annotations.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.ComponentModel.Primitives.dll">
+      <PackagePath>System.ComponentModel.Primitives.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.ComponentModel.TypeConverter.dll">
+      <PackagePath>System.ComponentModel.TypeConverter.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.ComponentModel.dll">
+      <PackagePath>System.ComponentModel.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Diagnostics.Process.dll">
+      <PackagePath>System.Diagnostics.Process.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Diagnostics.StackTrace.dll">
+      <PackagePath>System.Diagnostics.StackTrace.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.IO.Compression.dll">
+      <PackagePath>System.IO.Compression.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.IO.MemoryMappedFiles.dll">
+      <PackagePath>System.IO.MemoryMappedFiles.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Linq.Expressions.dll">
+      <PackagePath>System.Linq.Expressions.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Linq.dll">
+      <PackagePath>System.Linq.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.ObjectModel.dll">
+      <PackagePath>System.ObjectModel.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Private.CoreLib.dll">
+      <PackagePath>System.Private.CoreLib.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Private.Uri.dll">
+      <PackagePath>System.Private.Uri.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Reflection.Metadata.dll">
+      <PackagePath>System.Reflection.Metadata.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Runtime.InteropServices.dll">
+      <PackagePath>System.Runtime.InteropServices.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Security.Cryptography.dll">
+      <PackagePath>System.Security.Cryptography.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\Microsoft.Windows.SDK.NET.dll">
+      <PackagePath>Microsoft.Windows.SDK.NET.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\WinRT.Runtime.dll">
+      <PackagePath>WinRT.Runtime.dll</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\ExifToolApp.deps.json">
+      <PackagePath>ExifToolApp.deps.json</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\communitytoolkit.winui.ui.controls.datagrid\7.1.2\lib\net5.0-windows10.0.18362\CommunityToolkit.WinUI.UI.Controls.DataGrid.pri">
+      <PackagePath>CommunityToolkit.WinUI.UI.Controls.DataGrid.pri</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\Assets\LockScreenLogo.scale-200.png">
+      <PackagePath>Assets\LockScreenLogo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\Assets\SplashScreen.scale-200.png">
+      <PackagePath>Assets\SplashScreen.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\Assets\Square150x150Logo.scale-200.png">
+      <PackagePath>Assets\Square150x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\Assets\Square44x44Logo.scale-200.png">
+      <PackagePath>Assets\Square44x44Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\Assets\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>Assets\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\Assets\StoreLogo.png">
+      <PackagePath>Assets\StoreLogo.png</PackagePath>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\Assets\Wide310x150Logo.scale-200.png">
+      <PackagePath>Assets\Wide310x150Logo.scale-200.png</PackagePath>
+    </AppxPackagedFile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResolvedSDKReference Include="C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-x86\Microsoft.WindowsAppRuntime.1.7.msix">
+      <Name>Microsoft.WindowsAppRuntime.1.7</Name>
+      <Version>7000.522.1444.0</Version>
+      <Architecture>x86</Architecture>
+      <FrameworkIdentity>Name = Microsoft.WindowsAppRuntime.1.7, MinVersion = 7000.522.1444.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-x86\Microsoft.WindowsAppRuntime.1.7.msix</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-x86\Microsoft.WindowsAppRuntime.1.7.msix">
+      <Name>Microsoft.WindowsAppRuntime.1.7</Name>
+      <Version>7000.522.1444.0</Version>
+      <Architecture>win32</Architecture>
+      <FrameworkIdentity>Name = Microsoft.WindowsAppRuntime.1.7, MinVersion = 7000.522.1444.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-x86\Microsoft.WindowsAppRuntime.1.7.msix</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-x64\Microsoft.WindowsAppRuntime.1.7.msix">
+      <Name>Microsoft.WindowsAppRuntime.1.7</Name>
+      <Version>7000.522.1444.0</Version>
+      <Architecture>x64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.WindowsAppRuntime.1.7, MinVersion = 7000.522.1444.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-x64\Microsoft.WindowsAppRuntime.1.7.msix</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-arm64\Microsoft.WindowsAppRuntime.1.7.msix">
+      <Name>Microsoft.WindowsAppRuntime.1.7</Name>
+      <Version>7000.522.1444.0</Version>
+      <Architecture>arm64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.WindowsAppRuntime.1.7, MinVersion = 7000.522.1444.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-arm64\Microsoft.WindowsAppRuntime.1.7.msix</AppxLocation>
+      <MoreInfo></MoreInfo>
+    </ResolvedSDKReference>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,2319 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Machine>AMSNAGM0FR64L</Machine>
+    <WindowsUser>7000040142</WindowsUser>
+    <TargetPlatformIdentifier>Windows</TargetPlatformIdentifier>
+    <TargetOsVersion>10.0</TargetOsVersion>
+    <TargetOsDescription>Windows 10.0</TargetOsDescription>
+    <SolutionConfiguration>Release|x64</SolutionConfiguration>
+    <PackageArchitecture>x64</PackageArchitecture>
+    <PackageIdentityName>04f8772a-ba2c-4662-8cff-d3c4da96f876</PackageIdentityName>
+    <PackageIdentityPublisher>CN=7000040142</PackageIdentityPublisher>
+    <IntermediateOutputPath>C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\</IntermediateOutputPath>
+    <RemoteDeploymentType>CopyToDevice</RemoteDeploymentType>
+    <PackageRegistrationPath>
+    </PackageRegistrationPath>
+    <RemoveNonLayoutFiles>false</RemoveNonLayoutFiles>
+    <DeployOptionalPackages>false</DeployOptionalPackages>
+    <WindowsSdkPath>C:\Program Files %28x86%29\Windows Kits\10\</WindowsSdkPath>
+    <LayoutDir>C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\bin\x64\Release\net8.0-windows10.0.19041.0\win-x64\AppX</LayoutDir>
+    <RegisteredManifestChecksum>C5B57066B00E0245C4083B30671857093B118FA243F8B1168F6F0EBB0AC8D826</RegisteredManifestChecksum>
+    <RegisteredPackageMoniker>04f8772a-ba2c-4662-8cff-d3c4da96f876_1.0.0.0_x64__jc40j2sc2cjxp</RegisteredPackageMoniker>
+    <RegisteredUserModeAppID>04f8772a-ba2c-4662-8cff-d3c4da96f876_jc40j2sc2cjxp!App</RegisteredUserModeAppID>
+    <RegisteredPackageID>04f8772a-ba2c-4662-8cff-d3c4da96f876</RegisteredPackageID>
+    <RegisteredPackagePublisher>CN=7000040142</RegisteredPackagePublisher>
+    <RegisteredVersion>1.0.0.0</RegisteredVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <AppXManifest Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\bin\x64\Release\net8.0-windows10.0.19041.0\win-x64\AppxManifest.xml">
+      <PackagePath>AppxManifest.xml</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+      <Modified>2025-06-10T22:37:40.555</Modified>
+    </AppXManifest>
+  </ItemGroup>
+  <ItemGroup>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\bin\x64\Release\net8.0-windows10.0.19041.0\win-x64\resources.pri">
+      <PackagePath>resources.pri</PackagePath>
+      <Modified>2025-06-10T22:37:28.136</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\bin\x64\Release\net8.0-windows10.0.19041.0\win-x64\ExifToolApp.runtimeconfig.json">
+      <PackagePath>ExifToolApp.runtimeconfig.json</PackagePath>
+      <Modified>2025-06-10T22:37:28.011</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\apphost.exe">
+      <PackagePath>ExifToolApp.exe</PackagePath>
+      <Modified>2025-06-10T22:37:27.212</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool.exe">
+      <PackagePath>exiftool.exe</PackagePath>
+      <Modified>2025-04-27T22:17:24.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\exiftool.pl">
+      <PackagePath>exiftool_files\exiftool.pl</PackagePath>
+      <Modified>2025-04-26T00:19:46.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\libgcc_s_seh-1.dll">
+      <PackagePath>exiftool_files\libgcc_s_seh-1.dll</PackagePath>
+      <Modified>2019-03-15T05:36:06.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\liblzma-5__.dll">
+      <PackagePath>exiftool_files\liblzma-5__.dll</PackagePath>
+      <Modified>2019-05-22T23:14:52.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\libstdc++-6.dll">
+      <PackagePath>exiftool_files\libstdc++-6.dll</PackagePath>
+      <Modified>2019-03-15T05:36:06.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\libwinpthread-1.dll">
+      <PackagePath>exiftool_files\libwinpthread-1.dll</PackagePath>
+      <Modified>2019-03-15T05:36:06.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip.pm</PackagePath>
+      <Modified>2020-03-13T01:57:30.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip\Archive.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip\Archive.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip\DirectoryMember.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip\DirectoryMember.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip\FileMember.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip\FileMember.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip\Member.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip\Member.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip\NewFileMember.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip\NewFileMember.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip\StringMember.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip\StringMember.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Archive\Zip\ZipFileMember.pm">
+      <PackagePath>exiftool_files\lib\Archive\Zip\ZipFileMember.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\AutoLoader.pm">
+      <PackagePath>exiftool_files\lib\AutoLoader.pm</PackagePath>
+      <Modified>2020-12-18T16:57:52.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\autouse.pm">
+      <PackagePath>exiftool_files\lib\autouse.pm</PackagePath>
+      <Modified>2020-12-18T16:58:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\B\B.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\B\B.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:01:56.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Compress\Raw\Bzip2\Bzip2.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Compress\Raw\Bzip2\Bzip2.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:10:58.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Compress\Raw\Lzma\autosplit.ix">
+      <PackagePath>exiftool_files\lib\auto\Compress\Raw\Lzma\autosplit.ix</PackagePath>
+      <Modified>2023-06-26T05:44:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Compress\Raw\Lzma\Lzma.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Compress\Raw\Lzma\Lzma.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:51:26.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Compress\Raw\Zlib\Zlib.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Compress\Raw\Zlib\Zlib.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:11:08.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\CryptX\CryptX.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\CryptX\CryptX.xs.dll</PackagePath>
+      <Modified>2021-01-24T22:13:10.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Cwd\Cwd.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Cwd\Cwd.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:01:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Data\Dumper\Dumper.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Data\Dumper\Dumper.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:02:12.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Digest\MD5\MD5.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Digest\MD5\MD5.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:11:58.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Digest\SHA\SHA.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Digest\SHA\SHA.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:02:30.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Encode\Encode.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Encode\Encode.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:12:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Fcntl\Fcntl.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Fcntl\Fcntl.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:03:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\File\Glob\Glob.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\File\Glob\Glob.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:03:08.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\IO\Compress\Brotli\Brotli.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\IO\Compress\Brotli\Brotli.xs.dll</PackagePath>
+      <Modified>2023-06-26T17:11:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\IO\IO.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\IO\IO.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:16:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\List\Util\Util.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\List\Util\Util.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:03:24.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Math\BigInt\FastCalc\FastCalc.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Math\BigInt\FastCalc\FastCalc.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:03:30.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Math\BigInt\GMP\GMP.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Math\BigInt\GMP\GMP.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:54:08.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\MIME\Base64\Base64.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\MIME\Base64\Base64.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:19:34.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\mro\mro.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\mro\mro.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:04:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\PerlIO\scalar\scalar.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\PerlIO\scalar\scalar.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:03:46.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\POSIX\POSIX.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\POSIX\POSIX.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:03:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\re\re.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\re\re.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:04:58.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Socket\Socket.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Socket\Socket.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:28:16.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Storable\Storable.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Storable\Storable.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:03:56.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Time\HiRes\HiRes.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Time\HiRes\HiRes.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:04:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Time\Piece\Piece.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Time\Piece\Piece.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:04:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Unicode\LineBreak\LineBreak.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Unicode\LineBreak\LineBreak.xs.dll</PackagePath>
+      <Modified>2021-01-24T22:49:30.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Win32API\File\File.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Win32API\File\File.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:04:14.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Win32\API\API.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Win32\API\API.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:46:28.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Win32\FindFile\FindFile.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Win32\FindFile\FindFile.xs.dll</PackagePath>
+      <Modified>2023-06-26T17:16:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\auto\Win32\Win32.xs.dll">
+      <PackagePath>exiftool_files\lib\auto\Win32\Win32.xs.dll</PackagePath>
+      <Modified>2021-01-24T21:29:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\B.pm">
+      <PackagePath>exiftool_files\lib\B.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\base.pm">
+      <PackagePath>exiftool_files\lib\base.pm</PackagePath>
+      <Modified>2020-12-18T16:58:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Benchmark.pm">
+      <PackagePath>exiftool_files\lib\Benchmark.pm</PackagePath>
+      <Modified>2020-12-18T16:58:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\bytes.pm">
+      <PackagePath>exiftool_files\lib\bytes.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\bytes_heavy.pl">
+      <PackagePath>exiftool_files\lib\bytes_heavy.pl</PackagePath>
+      <Modified>2020-12-18T16:58:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\B\Deparse.pm">
+      <PackagePath>exiftool_files\lib\B\Deparse.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Carp.pm">
+      <PackagePath>exiftool_files\lib\Carp.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Class\Struct.pm">
+      <PackagePath>exiftool_files\lib\Class\Struct.pm</PackagePath>
+      <Modified>2020-12-18T16:58:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Compress\Raw\Bzip2.pm">
+      <PackagePath>exiftool_files\lib\Compress\Raw\Bzip2.pm</PackagePath>
+      <Modified>2021-01-07T18:10:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Compress\Raw\Lzma.pm">
+      <PackagePath>exiftool_files\lib\Compress\Raw\Lzma.pm</PackagePath>
+      <Modified>2023-06-26T05:44:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Compress\Raw\Zlib.pm">
+      <PackagePath>exiftool_files\lib\Compress\Raw\Zlib.pm</PackagePath>
+      <Modified>2021-01-07T18:10:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Compress\Zlib.pm">
+      <PackagePath>exiftool_files\lib\Compress\Zlib.pm</PackagePath>
+      <Modified>2021-01-07T18:10:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Config.pm">
+      <PackagePath>exiftool_files\lib\Config.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Config_git.pl">
+      <PackagePath>exiftool_files\lib\Config_git.pl</PackagePath>
+      <Modified>2021-01-24T21:01:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Config_heavy.pl">
+      <PackagePath>exiftool_files\lib\Config_heavy.pl</PackagePath>
+      <Modified>2021-01-24T21:01:28.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\constant.pm">
+      <PackagePath>exiftool_files\lib\constant.pm</PackagePath>
+      <Modified>2020-12-18T16:58:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\CPAN\Config.pm">
+      <PackagePath>exiftool_files\lib\CPAN\Config.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\CryptX.pm">
+      <PackagePath>exiftool_files\lib\CryptX.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Cwd.pm">
+      <PackagePath>exiftool_files\lib\Cwd.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Data\Dumper.pm">
+      <PackagePath>exiftool_files\lib\Data\Dumper.pm</PackagePath>
+      <Modified>2020-12-26T22:06:10.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Digest\base.pm">
+      <PackagePath>exiftool_files\lib\Digest\base.pm</PackagePath>
+      <Modified>2020-10-14T04:59:04.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Digest\MD5.pm">
+      <PackagePath>exiftool_files\lib\Digest\MD5.pm</PackagePath>
+      <Modified>2020-10-06T06:51:14.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Digest\Perl\MD5.pm">
+      <PackagePath>exiftool_files\lib\Digest\Perl\MD5.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Digest\SHA.pm">
+      <PackagePath>exiftool_files\lib\Digest\SHA.pm</PackagePath>
+      <Modified>2020-12-18T16:57:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\DynaLoader.pm">
+      <PackagePath>exiftool_files\lib\DynaLoader.pm</PackagePath>
+      <Modified>2021-01-24T21:01:46.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Encode.pm">
+      <PackagePath>exiftool_files\lib\Encode.pm</PackagePath>
+      <Modified>2020-12-02T08:28:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Encode\Alias.pm">
+      <PackagePath>exiftool_files\lib\Encode\Alias.pm</PackagePath>
+      <Modified>2020-12-18T16:57:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Encode\Config.pm">
+      <PackagePath>exiftool_files\lib\Encode\Config.pm</PackagePath>
+      <Modified>2020-12-18T16:57:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Encode\Encoding.pm">
+      <PackagePath>exiftool_files\lib\Encode\Encoding.pm</PackagePath>
+      <Modified>2020-12-18T16:57:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Encode\MIME\Name.pm">
+      <PackagePath>exiftool_files\lib\Encode\MIME\Name.pm</PackagePath>
+      <Modified>2020-12-18T16:57:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Errno.pm">
+      <PackagePath>exiftool_files\lib\Errno.pm</PackagePath>
+      <Modified>2021-01-24T21:07:06.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Exporter.pm">
+      <PackagePath>exiftool_files\lib\Exporter.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Exporter\Heavy.pm">
+      <PackagePath>exiftool_files\lib\Exporter\Heavy.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\ExtUtils\Command.pm">
+      <PackagePath>exiftool_files\lib\ExtUtils\Command.pm</PackagePath>
+      <Modified>2020-12-22T01:16:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\ExtUtils\Command\MM.pm">
+      <PackagePath>exiftool_files\lib\ExtUtils\Command\MM.pm</PackagePath>
+      <Modified>2020-12-22T01:16:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Fcntl.pm">
+      <PackagePath>exiftool_files\lib\Fcntl.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\feature.pm">
+      <PackagePath>exiftool_files\lib\feature.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\FileHandle.pm">
+      <PackagePath>exiftool_files\lib\FileHandle.pm</PackagePath>
+      <Modified>2020-12-18T16:58:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Basename.pm">
+      <PackagePath>exiftool_files\lib\File\Basename.pm</PackagePath>
+      <Modified>2020-12-18T16:58:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Copy.pm">
+      <PackagePath>exiftool_files\lib\File\Copy.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Find.pm">
+      <PackagePath>exiftool_files\lib\File\Find.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Glob.pm">
+      <PackagePath>exiftool_files\lib\File\Glob.pm</PackagePath>
+      <Modified>2020-12-18T16:58:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\GlobMapper.pm">
+      <PackagePath>exiftool_files\lib\File\GlobMapper.pm</PackagePath>
+      <Modified>2020-09-17T01:42:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\Darwin.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\Darwin.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\Darwin\Carbon.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\Darwin\Carbon.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\Darwin\Cocoa.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\Darwin\Cocoa.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\Driver.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\Driver.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\FreeDesktop.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\FreeDesktop.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\MacOS9.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\MacOS9.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\Test.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\Test.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\Unix.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\Unix.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\HomeDir\Windows.pm">
+      <PackagePath>exiftool_files\lib\File\HomeDir\Windows.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Path.pm">
+      <PackagePath>exiftool_files\lib\File\Path.pm</PackagePath>
+      <Modified>2020-11-05T08:20:24.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\RandomAccess.pm">
+      <PackagePath>exiftool_files\lib\File\RandomAccess.pm</PackagePath>
+      <Modified>2024-12-31T04:02:32.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\RandomAccess.pod">
+      <PackagePath>exiftool_files\lib\File\RandomAccess.pod</PackagePath>
+      <Modified>2024-12-31T04:02:34.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Spec.pm">
+      <PackagePath>exiftool_files\lib\File\Spec.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Spec\Unix.pm">
+      <PackagePath>exiftool_files\lib\File\Spec\Unix.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Spec\Win32.pm">
+      <PackagePath>exiftool_files\lib\File\Spec\Win32.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\stat.pm">
+      <PackagePath>exiftool_files\lib\File\stat.pm</PackagePath>
+      <Modified>2020-12-18T16:58:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Temp.pm">
+      <PackagePath>exiftool_files\lib\File\Temp.pm</PackagePath>
+      <Modified>2020-10-03T13:04:22.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\File\Which.pm">
+      <PackagePath>exiftool_files\lib\File\Which.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool.pm</PackagePath>
+      <Modified>2025-04-26T00:19:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool.pod">
+      <PackagePath>exiftool_files\lib\Image\ExifTool.pod</PackagePath>
+      <Modified>2025-04-22T20:36:52.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\7Z.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\7Z.pm</PackagePath>
+      <Modified>2025-02-27T19:57:04.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\AAC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\AAC.pm</PackagePath>
+      <Modified>2025-02-27T19:57:04.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\AES.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\AES.pm</PackagePath>
+      <Modified>2025-02-27T19:57:04.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\AFCP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\AFCP.pm</PackagePath>
+      <Modified>2025-02-27T19:57:04.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\AIFF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\AIFF.pm</PackagePath>
+      <Modified>2025-02-27T19:57:04.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\APE.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\APE.pm</PackagePath>
+      <Modified>2025-02-27T19:57:04.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\APP12.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\APP12.pm</PackagePath>
+      <Modified>2025-02-27T19:57:06.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Apple.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Apple.pm</PackagePath>
+      <Modified>2025-03-11T04:15:04.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ASF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ASF.pm</PackagePath>
+      <Modified>2025-02-27T19:57:06.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Audible.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Audible.pm</PackagePath>
+      <Modified>2025-02-27T19:57:06.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\BigTIFF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\BigTIFF.pm</PackagePath>
+      <Modified>2025-02-27T19:57:06.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\BMP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\BMP.pm</PackagePath>
+      <Modified>2025-02-27T19:57:06.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\BPG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\BPG.pm</PackagePath>
+      <Modified>2025-02-27T19:57:08.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\BuildTagLookup.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\BuildTagLookup.pm</PackagePath>
+      <Modified>2025-04-02T22:33:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\BZZ.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\BZZ.pm</PackagePath>
+      <Modified>2025-02-27T19:57:08.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Canon.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Canon.pm</PackagePath>
+      <Modified>2025-04-22T15:58:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\CanonCustom.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\CanonCustom.pm</PackagePath>
+      <Modified>2025-02-27T19:57:08.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\CanonRaw.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\CanonRaw.pm</PackagePath>
+      <Modified>2025-02-27T19:57:08.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\CanonVRD.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\CanonVRD.pm</PackagePath>
+      <Modified>2025-02-27T19:57:10.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\CaptureOne.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\CaptureOne.pm</PackagePath>
+      <Modified>2025-02-27T19:57:10.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Casio.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Casio.pm</PackagePath>
+      <Modified>2025-02-27T19:57:10.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\CBOR.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\CBOR.pm</PackagePath>
+      <Modified>2025-02-27T19:57:10.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset.pm</PackagePath>
+      <Modified>2025-02-27T19:57:12.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Arabic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Arabic.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Baltic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Baltic.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Cyrillic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Cyrillic.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\DOSCyrillic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\DOSCyrillic.pm</PackagePath>
+      <Modified>2020-03-23T17:39:58.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\DOSLatin1.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\DOSLatin1.pm</PackagePath>
+      <Modified>2017-10-31T16:24:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\DOSLatinUS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\DOSLatinUS.pm</PackagePath>
+      <Modified>2017-10-31T16:24:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Greek.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Greek.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Hebrew.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Hebrew.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\JIS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\JIS.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Latin.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Latin.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Latin2.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Latin2.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacArabic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacArabic.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacChineseCN.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacChineseCN.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacChineseTW.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacChineseTW.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacCroatian.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacCroatian.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacCyrillic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacCyrillic.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacGreek.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacGreek.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacHebrew.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacHebrew.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacIceland.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacIceland.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacJapanese.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacJapanese.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacKorean.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacKorean.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacLatin2.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacLatin2.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacRoman.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacRoman.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacRomanian.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacRomanian.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacRSymbol.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacRSymbol.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacThai.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacThai.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\MacTurkish.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\MacTurkish.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\PDFDoc.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\PDFDoc.pm</PackagePath>
+      <Modified>2010-10-23T03:45:56.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\ShiftJIS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\ShiftJIS.pm</PackagePath>
+      <Modified>2010-07-30T15:11:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Symbol.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Symbol.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Thai.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Thai.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Turkish.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Turkish.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Charset\Vietnam.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Charset\Vietnam.pm</PackagePath>
+      <Modified>2010-07-14T19:28:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\DarwinCore.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\DarwinCore.pm</PackagePath>
+      <Modified>2025-03-10T15:58:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\DICOM.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\DICOM.pm</PackagePath>
+      <Modified>2025-02-27T19:57:12.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\DJI.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\DJI.pm</PackagePath>
+      <Modified>2025-02-27T19:57:12.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\DjVu.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\DjVu.pm</PackagePath>
+      <Modified>2025-02-27T19:57:14.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\DNG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\DNG.pm</PackagePath>
+      <Modified>2025-02-27T19:57:14.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\DPX.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\DPX.pm</PackagePath>
+      <Modified>2025-02-27T19:57:14.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\DV.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\DV.pm</PackagePath>
+      <Modified>2025-02-27T19:57:14.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\EXE.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\EXE.pm</PackagePath>
+      <Modified>2025-02-27T19:57:16.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Exif.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Exif.pm</PackagePath>
+      <Modified>2025-03-03T20:15:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\FITS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\FITS.pm</PackagePath>
+      <Modified>2025-02-27T19:57:16.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Fixup.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Fixup.pm</PackagePath>
+      <Modified>2025-02-27T19:57:16.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\FLAC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\FLAC.pm</PackagePath>
+      <Modified>2025-02-27T19:57:18.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Flash.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Flash.pm</PackagePath>
+      <Modified>2025-02-27T19:57:18.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\FlashPix.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\FlashPix.pm</PackagePath>
+      <Modified>2025-02-27T19:57:18.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\FLIF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\FLIF.pm</PackagePath>
+      <Modified>2025-02-27T19:57:18.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\FLIR.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\FLIR.pm</PackagePath>
+      <Modified>2025-02-27T19:57:18.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Font.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Font.pm</PackagePath>
+      <Modified>2025-02-27T19:57:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\FotoStation.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\FotoStation.pm</PackagePath>
+      <Modified>2025-02-27T19:57:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\FujiFilm.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\FujiFilm.pm</PackagePath>
+      <Modified>2025-02-27T19:57:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\GE.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\GE.pm</PackagePath>
+      <Modified>2025-02-27T19:57:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Geolocation.dat">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Geolocation.dat</PackagePath>
+      <Modified>2025-03-11T14:41:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Geolocation.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Geolocation.pm</PackagePath>
+      <Modified>2025-02-27T19:57:22.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Geotag.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Geotag.pm</PackagePath>
+      <Modified>2025-02-27T19:57:22.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\GeoTiff.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\GeoTiff.pm</PackagePath>
+      <Modified>2025-02-27T19:57:22.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\GIF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\GIF.pm</PackagePath>
+      <Modified>2025-02-27T19:57:22.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\GIMP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\GIMP.pm</PackagePath>
+      <Modified>2025-04-25T23:49:26.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\GM.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\GM.pm</PackagePath>
+      <Modified>2025-02-27T22:21:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\GoPro.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\GoPro.pm</PackagePath>
+      <Modified>2025-02-27T19:57:24.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\GPS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\GPS.pm</PackagePath>
+      <Modified>2025-03-03T20:15:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\H264.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\H264.pm</PackagePath>
+      <Modified>2025-02-27T19:57:26.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\HP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\HP.pm</PackagePath>
+      <Modified>2025-02-27T19:57:26.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\HTML.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\HTML.pm</PackagePath>
+      <Modified>2025-02-27T19:57:26.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\HtmlDump.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\HtmlDump.pm</PackagePath>
+      <Modified>2025-02-27T19:57:26.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ICC_Profile.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ICC_Profile.pm</PackagePath>
+      <Modified>2025-03-20T22:26:04.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ICO.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ICO.pm</PackagePath>
+      <Modified>2025-02-27T19:57:28.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ID3.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ID3.pm</PackagePath>
+      <Modified>2025-02-27T19:57:28.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Import.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Import.pm</PackagePath>
+      <Modified>2025-02-27T19:57:28.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\InDesign.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\InDesign.pm</PackagePath>
+      <Modified>2025-02-27T19:57:28.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\InfiRay.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\InfiRay.pm</PackagePath>
+      <Modified>2025-02-27T19:57:30.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\IPTC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\IPTC.pm</PackagePath>
+      <Modified>2025-02-27T19:57:30.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ISO.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ISO.pm</PackagePath>
+      <Modified>2025-02-27T19:57:30.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ITC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ITC.pm</PackagePath>
+      <Modified>2025-02-27T19:57:30.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\iWork.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\iWork.pm</PackagePath>
+      <Modified>2025-02-27T19:58:08.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\JPEG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\JPEG.pm</PackagePath>
+      <Modified>2025-04-22T20:34:50.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Jpeg2000.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Jpeg2000.pm</PackagePath>
+      <Modified>2025-02-27T19:57:32.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\JPEGDigest.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\JPEGDigest.pm</PackagePath>
+      <Modified>2025-02-27T19:57:32.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\JSON.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\JSON.pm</PackagePath>
+      <Modified>2025-02-27T19:57:32.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\JVC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\JVC.pm</PackagePath>
+      <Modified>2025-02-27T19:57:34.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Kodak.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Kodak.pm</PackagePath>
+      <Modified>2025-02-27T19:57:34.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\KyoceraRaw.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\KyoceraRaw.pm</PackagePath>
+      <Modified>2025-02-27T19:57:34.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\cs.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\cs.pm</PackagePath>
+      <Modified>2024-12-31T04:02:34.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\de.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\de.pm</PackagePath>
+      <Modified>2024-12-31T04:02:34.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\en_ca.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\en_ca.pm</PackagePath>
+      <Modified>2024-12-31T04:02:34.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\en_gb.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\en_gb.pm</PackagePath>
+      <Modified>2024-12-31T04:02:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\es.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\es.pm</PackagePath>
+      <Modified>2024-12-31T04:02:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\fi.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\fi.pm</PackagePath>
+      <Modified>2024-12-31T04:02:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\fr.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\fr.pm</PackagePath>
+      <Modified>2024-12-31T04:02:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\it.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\it.pm</PackagePath>
+      <Modified>2024-12-31T04:02:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\ja.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\ja.pm</PackagePath>
+      <Modified>2024-12-31T04:02:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\ko.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\ko.pm</PackagePath>
+      <Modified>2024-12-31T04:02:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\nl.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\nl.pm</PackagePath>
+      <Modified>2024-12-31T04:02:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\pl.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\pl.pm</PackagePath>
+      <Modified>2024-12-31T04:02:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\ru.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\ru.pm</PackagePath>
+      <Modified>2024-12-31T04:02:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\sk.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\sk.pm</PackagePath>
+      <Modified>2024-12-31T04:02:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\sv.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\sv.pm</PackagePath>
+      <Modified>2024-12-31T04:02:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\tr.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\tr.pm</PackagePath>
+      <Modified>2024-12-31T04:02:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\zh_cn.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\zh_cn.pm</PackagePath>
+      <Modified>2024-12-31T04:02:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lang\zh_tw.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lang\zh_tw.pm</PackagePath>
+      <Modified>2024-12-31T04:02:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Leaf.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Leaf.pm</PackagePath>
+      <Modified>2025-02-27T19:57:34.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\LIF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\LIF.pm</PackagePath>
+      <Modified>2025-02-27T19:57:34.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\LigoGPS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\LigoGPS.pm</PackagePath>
+      <Modified>2025-04-25T23:49:26.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\LNK.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\LNK.pm</PackagePath>
+      <Modified>2025-02-27T19:57:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Lytro.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Lytro.pm</PackagePath>
+      <Modified>2025-02-27T19:57:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\M2TS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\M2TS.pm</PackagePath>
+      <Modified>2025-02-27T19:57:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MacOS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MacOS.pm</PackagePath>
+      <Modified>2025-02-27T19:57:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MakerNotes.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MakerNotes.pm</PackagePath>
+      <Modified>2025-02-27T19:57:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Matroska.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Matroska.pm</PackagePath>
+      <Modified>2025-02-27T19:57:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Microsoft.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Microsoft.pm</PackagePath>
+      <Modified>2025-02-27T19:57:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MIE.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MIE.pm</PackagePath>
+      <Modified>2025-02-27T19:57:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MIEUnits.pod">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MIEUnits.pod</PackagePath>
+      <Modified>2024-12-31T04:03:18.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MIFF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MIFF.pm</PackagePath>
+      <Modified>2025-02-27T19:57:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Minolta.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Minolta.pm</PackagePath>
+      <Modified>2025-02-27T19:57:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MinoltaRaw.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MinoltaRaw.pm</PackagePath>
+      <Modified>2025-02-27T19:57:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MISB.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MISB.pm</PackagePath>
+      <Modified>2025-02-27T19:57:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MNG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MNG.pm</PackagePath>
+      <Modified>2025-02-27T19:57:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MOI.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MOI.pm</PackagePath>
+      <Modified>2025-02-27T19:57:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Motorola.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Motorola.pm</PackagePath>
+      <Modified>2025-02-27T19:57:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MPC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MPC.pm</PackagePath>
+      <Modified>2025-02-27T19:57:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MPEG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MPEG.pm</PackagePath>
+      <Modified>2025-02-27T19:57:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MPF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MPF.pm</PackagePath>
+      <Modified>2025-04-14T00:24:04.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MRC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MRC.pm</PackagePath>
+      <Modified>2025-02-27T19:57:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MWG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MWG.pm</PackagePath>
+      <Modified>2025-02-27T19:57:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\MXF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\MXF.pm</PackagePath>
+      <Modified>2025-02-27T19:57:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Nikon.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Nikon.pm</PackagePath>
+      <Modified>2025-03-27T17:59:52.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\NikonCapture.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\NikonCapture.pm</PackagePath>
+      <Modified>2025-02-27T19:57:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\NikonCustom.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\NikonCustom.pm</PackagePath>
+      <Modified>2025-02-27T19:57:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\NikonSettings.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\NikonSettings.pm</PackagePath>
+      <Modified>2025-02-27T19:57:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Nintendo.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Nintendo.pm</PackagePath>
+      <Modified>2025-02-27T19:57:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Ogg.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Ogg.pm</PackagePath>
+      <Modified>2025-02-27T19:57:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Olympus.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Olympus.pm</PackagePath>
+      <Modified>2025-04-22T15:58:56.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\OOXML.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\OOXML.pm</PackagePath>
+      <Modified>2025-02-27T19:57:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\OpenEXR.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\OpenEXR.pm</PackagePath>
+      <Modified>2025-02-27T19:57:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Opus.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Opus.pm</PackagePath>
+      <Modified>2025-02-27T19:57:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Other.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Other.pm</PackagePath>
+      <Modified>2025-02-27T19:57:46.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Palm.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Palm.pm</PackagePath>
+      <Modified>2025-02-27T19:57:46.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Panasonic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Panasonic.pm</PackagePath>
+      <Modified>2025-04-25T23:49:56.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PanasonicRaw.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PanasonicRaw.pm</PackagePath>
+      <Modified>2025-02-27T19:57:46.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Parrot.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Parrot.pm</PackagePath>
+      <Modified>2025-04-22T18:11:42.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PCAP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PCAP.pm</PackagePath>
+      <Modified>2025-03-11T20:23:26.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PCX.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PCX.pm</PackagePath>
+      <Modified>2025-02-27T19:57:46.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PDF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PDF.pm</PackagePath>
+      <Modified>2025-02-27T19:57:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Pentax.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Pentax.pm</PackagePath>
+      <Modified>2025-04-22T20:20:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PGF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PGF.pm</PackagePath>
+      <Modified>2025-02-27T19:57:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PhaseOne.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PhaseOne.pm</PackagePath>
+      <Modified>2025-02-27T19:57:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PhotoCD.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PhotoCD.pm</PackagePath>
+      <Modified>2025-02-27T19:57:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PhotoMechanic.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PhotoMechanic.pm</PackagePath>
+      <Modified>2025-02-27T19:57:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Photoshop.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Photoshop.pm</PackagePath>
+      <Modified>2025-02-27T19:57:50.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PICT.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PICT.pm</PackagePath>
+      <Modified>2025-02-27T19:57:50.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PLIST.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PLIST.pm</PackagePath>
+      <Modified>2025-03-11T04:29:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Plot.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Plot.pm</PackagePath>
+      <Modified>2025-04-22T22:33:56.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PLUS.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PLUS.pm</PackagePath>
+      <Modified>2025-02-27T19:57:50.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PNG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PNG.pm</PackagePath>
+      <Modified>2025-02-27T19:57:50.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PostScript.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PostScript.pm</PackagePath>
+      <Modified>2025-02-27T19:57:50.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PPM.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PPM.pm</PackagePath>
+      <Modified>2025-02-27T19:57:52.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PrintIM.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PrintIM.pm</PackagePath>
+      <Modified>2025-02-27T19:57:52.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Protobuf.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Protobuf.pm</PackagePath>
+      <Modified>2025-03-05T19:16:06.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\PSP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\PSP.pm</PackagePath>
+      <Modified>2025-02-27T19:57:52.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Qualcomm.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Qualcomm.pm</PackagePath>
+      <Modified>2025-03-06T15:31:08.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\QuickTime.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\QuickTime.pm</PackagePath>
+      <Modified>2025-04-25T23:49:26.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\QuickTimeStream.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\QuickTimeStream.pl</PackagePath>
+      <Modified>2025-04-25T23:49:26.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Radiance.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Radiance.pm</PackagePath>
+      <Modified>2025-02-27T19:57:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Rawzor.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Rawzor.pm</PackagePath>
+      <Modified>2025-02-27T19:57:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\README">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\README</PackagePath>
+      <Modified>2025-04-16T14:31:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Real.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Real.pm</PackagePath>
+      <Modified>2025-02-27T19:57:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Reconyx.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Reconyx.pm</PackagePath>
+      <Modified>2025-02-27T19:57:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Red.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Red.pm</PackagePath>
+      <Modified>2025-02-27T19:57:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Ricoh.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Ricoh.pm</PackagePath>
+      <Modified>2025-02-27T19:57:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\RIFF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\RIFF.pm</PackagePath>
+      <Modified>2025-03-31T14:59:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\RSRC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\RSRC.pm</PackagePath>
+      <Modified>2025-02-27T19:57:56.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\RTF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\RTF.pm</PackagePath>
+      <Modified>2025-02-27T19:57:56.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Samsung.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Samsung.pm</PackagePath>
+      <Modified>2025-02-27T19:57:56.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Sanyo.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Sanyo.pm</PackagePath>
+      <Modified>2025-02-27T19:57:56.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Scalado.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Scalado.pm</PackagePath>
+      <Modified>2025-02-27T19:57:56.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Shift.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Shift.pl</PackagePath>
+      <Modified>2024-12-31T04:03:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Shortcuts.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Shortcuts.pm</PackagePath>
+      <Modified>2025-02-27T19:57:56.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Sigma.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Sigma.pm</PackagePath>
+      <Modified>2025-02-27T19:57:58.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\SigmaRaw.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\SigmaRaw.pm</PackagePath>
+      <Modified>2025-02-27T19:57:58.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Sony.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Sony.pm</PackagePath>
+      <Modified>2025-04-10T20:23:28.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\SonyIDC.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\SonyIDC.pm</PackagePath>
+      <Modified>2025-02-27T19:57:58.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Stim.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Stim.pm</PackagePath>
+      <Modified>2025-02-27T19:57:58.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\TagInfoXML.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\TagInfoXML.pm</PackagePath>
+      <Modified>2025-02-27T19:57:58.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\TagLookup.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\TagLookup.pm</PackagePath>
+      <Modified>2025-04-25T23:49:34.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\TagNames.pod">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\TagNames.pod</PackagePath>
+      <Modified>2025-04-27T22:15:50.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Text.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Text.pm</PackagePath>
+      <Modified>2025-02-27T19:58:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Theora.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Theora.pm</PackagePath>
+      <Modified>2025-02-27T19:58:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Torrent.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Torrent.pm</PackagePath>
+      <Modified>2025-02-27T19:58:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Trailer.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Trailer.pm</PackagePath>
+      <Modified>2025-02-27T20:12:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Unknown.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Unknown.pm</PackagePath>
+      <Modified>2025-02-27T19:58:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Validate.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Validate.pm</PackagePath>
+      <Modified>2025-03-03T16:38:10.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\VCard.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\VCard.pm</PackagePath>
+      <Modified>2025-02-27T19:58:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Vorbis.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Vorbis.pm</PackagePath>
+      <Modified>2025-02-27T19:58:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WPG.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WPG.pm</PackagePath>
+      <Modified>2025-02-27T19:58:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WriteCanonRaw.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WriteCanonRaw.pl</PackagePath>
+      <Modified>2025-01-29T20:07:52.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WriteExif.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WriteExif.pl</PackagePath>
+      <Modified>2025-04-27T22:14:58.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WriteIPTC.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WriteIPTC.pl</PackagePath>
+      <Modified>2024-12-31T04:03:46.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WritePDF.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WritePDF.pl</PackagePath>
+      <Modified>2025-02-19T19:32:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WritePhotoshop.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WritePhotoshop.pl</PackagePath>
+      <Modified>2024-12-31T04:03:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WritePNG.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WritePNG.pl</PackagePath>
+      <Modified>2024-12-31T04:03:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WritePostScript.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WritePostScript.pl</PackagePath>
+      <Modified>2024-12-31T04:03:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WriteQuickTime.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WriteQuickTime.pl</PackagePath>
+      <Modified>2025-04-16T03:41:24.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\Writer.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\Writer.pl</PackagePath>
+      <Modified>2025-04-27T22:14:58.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WriteRIFF.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WriteRIFF.pl</PackagePath>
+      <Modified>2025-01-23T15:48:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WriteXMP.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WriteXMP.pl</PackagePath>
+      <Modified>2024-12-31T04:03:50.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\WTV.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\WTV.pm</PackagePath>
+      <Modified>2025-02-27T19:58:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\XISF.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\XISF.pm</PackagePath>
+      <Modified>2025-02-27T19:58:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\XMP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\XMP.pm</PackagePath>
+      <Modified>2025-04-25T23:49:26.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\XMP2.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\XMP2.pl</PackagePath>
+      <Modified>2025-03-22T19:11:52.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\XMPStruct.pl">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\XMPStruct.pl</PackagePath>
+      <Modified>2025-01-31T16:48:24.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ZIP.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ZIP.pm</PackagePath>
+      <Modified>2025-02-27T19:58:04.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Image\ExifTool\ZISRAW.pm">
+      <PackagePath>exiftool_files\lib\Image\ExifTool\ZISRAW.pm</PackagePath>
+      <Modified>2025-02-27T19:58:04.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\integer.pm">
+      <PackagePath>exiftool_files\lib\integer.pm</PackagePath>
+      <Modified>2020-12-18T16:58:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO.pm">
+      <PackagePath>exiftool_files\lib\IO.pm</PackagePath>
+      <Modified>2021-01-05T05:24:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Adapter\Bzip2.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Adapter\Bzip2.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Adapter\Deflate.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Adapter\Deflate.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Base.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Base.pm</PackagePath>
+      <Modified>2021-01-07T18:10:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Base\Common.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Base\Common.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Brotli.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Brotli.pm</PackagePath>
+      <Modified>2018-05-20T03:57:56.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Bzip2.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Bzip2.pm</PackagePath>
+      <Modified>2021-01-07T18:10:50.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Gzip.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Gzip.pm</PackagePath>
+      <Modified>2021-01-07T18:10:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Gzip\Constants.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Gzip\Constants.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\RawDeflate.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\RawDeflate.pm</PackagePath>
+      <Modified>2021-01-07T18:10:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Compress\Zlib\Extra.pm">
+      <PackagePath>exiftool_files\lib\IO\Compress\Zlib\Extra.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Dir.pm">
+      <PackagePath>exiftool_files\lib\IO\Dir.pm</PackagePath>
+      <Modified>2021-01-05T05:24:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\File.pm">
+      <PackagePath>exiftool_files\lib\IO\File.pm</PackagePath>
+      <Modified>2021-01-05T05:24:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Handle.pm">
+      <PackagePath>exiftool_files\lib\IO\Handle.pm</PackagePath>
+      <Modified>2021-01-05T05:24:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Pipe.pm">
+      <PackagePath>exiftool_files\lib\IO\Pipe.pm</PackagePath>
+      <Modified>2021-01-05T05:24:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Seekable.pm">
+      <PackagePath>exiftool_files\lib\IO\Seekable.pm</PackagePath>
+      <Modified>2021-01-05T05:24:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Select.pm">
+      <PackagePath>exiftool_files\lib\IO\Select.pm</PackagePath>
+      <Modified>2021-01-05T05:24:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Socket.pm">
+      <PackagePath>exiftool_files\lib\IO\Socket.pm</PackagePath>
+      <Modified>2021-01-05T05:24:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Socket\INET.pm">
+      <PackagePath>exiftool_files\lib\IO\Socket\INET.pm</PackagePath>
+      <Modified>2021-01-05T05:24:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Socket\UNIX.pm">
+      <PackagePath>exiftool_files\lib\IO\Socket\UNIX.pm</PackagePath>
+      <Modified>2021-01-05T05:24:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\String.pm">
+      <PackagePath>exiftool_files\lib\IO\String.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Uncompress\Adapter\Inflate.pm">
+      <PackagePath>exiftool_files\lib\IO\Uncompress\Adapter\Inflate.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Uncompress\Base.pm">
+      <PackagePath>exiftool_files\lib\IO\Uncompress\Base.pm</PackagePath>
+      <Modified>2021-01-07T18:10:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Uncompress\Brotli.pm">
+      <PackagePath>exiftool_files\lib\IO\Uncompress\Brotli.pm</PackagePath>
+      <Modified>2018-05-20T03:57:56.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Uncompress\Gunzip.pm">
+      <PackagePath>exiftool_files\lib\IO\Uncompress\Gunzip.pm</PackagePath>
+      <Modified>2021-01-07T18:10:50.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\IO\Uncompress\RawInflate.pm">
+      <PackagePath>exiftool_files\lib\IO\Uncompress\RawInflate.pm</PackagePath>
+      <Modified>2021-01-07T18:10:50.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\List\Util.pm">
+      <PackagePath>exiftool_files\lib\List\Util.pm</PackagePath>
+      <Modified>2020-12-18T16:58:12.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\locale.pm">
+      <PackagePath>exiftool_files\lib\locale.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigFloat.pm">
+      <PackagePath>exiftool_files\lib\Math\BigFloat.pm</PackagePath>
+      <Modified>2020-12-18T16:58:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigFloat\Trace.pm">
+      <PackagePath>exiftool_files\lib\Math\BigFloat\Trace.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigInt.pm">
+      <PackagePath>exiftool_files\lib\Math\BigInt.pm</PackagePath>
+      <Modified>2020-12-18T16:58:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigInt\Calc.pm">
+      <PackagePath>exiftool_files\lib\Math\BigInt\Calc.pm</PackagePath>
+      <Modified>2020-12-18T16:58:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigInt\FastCalc.pm">
+      <PackagePath>exiftool_files\lib\Math\BigInt\FastCalc.pm</PackagePath>
+      <Modified>2020-12-18T16:58:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigInt\GMP.pm">
+      <PackagePath>exiftool_files\lib\Math\BigInt\GMP.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigInt\Lib.pm">
+      <PackagePath>exiftool_files\lib\Math\BigInt\Lib.pm</PackagePath>
+      <Modified>2020-12-18T16:58:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigInt\LTM.pm">
+      <PackagePath>exiftool_files\lib\Math\BigInt\LTM.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\BigInt\Trace.pm">
+      <PackagePath>exiftool_files\lib\Math\BigInt\Trace.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Math\Complex.pm">
+      <PackagePath>exiftool_files\lib\Math\Complex.pm</PackagePath>
+      <Modified>2020-12-18T17:04:34.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\MIME\Base64.pm">
+      <PackagePath>exiftool_files\lib\MIME\Base64.pm</PackagePath>
+      <Modified>2020-09-27T09:12:08.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\MIME\Charset.pm">
+      <PackagePath>exiftool_files\lib\MIME\Charset.pm</PackagePath>
+      <Modified>2017-04-11T18:18:08.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\MIME\Charset\_Compat.pm">
+      <PackagePath>exiftool_files\lib\MIME\Charset\_Compat.pm</PackagePath>
+      <Modified>2023-06-26T05:44:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\mro.pm">
+      <PackagePath>exiftool_files\lib\mro.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\overload.pm">
+      <PackagePath>exiftool_files\lib\overload.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\overloading.pm">
+      <PackagePath>exiftool_files\lib\overloading.pm</PackagePath>
+      <Modified>2020-12-18T16:58:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\overload\numbers.pm">
+      <PackagePath>exiftool_files\lib\overload\numbers.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\parent.pm">
+      <PackagePath>exiftool_files\lib\parent.pm</PackagePath>
+      <Modified>2020-12-18T16:58:26.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\PerlIO.pm">
+      <PackagePath>exiftool_files\lib\PerlIO.pm</PackagePath>
+      <Modified>2020-12-18T16:58:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\PerlIO\scalar.pm">
+      <PackagePath>exiftool_files\lib\PerlIO\scalar.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Portable.pm">
+      <PackagePath>exiftool_files\lib\Portable.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Portable\Config.pm">
+      <PackagePath>exiftool_files\lib\Portable\Config.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Portable\CPAN.pm">
+      <PackagePath>exiftool_files\lib\Portable\CPAN.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Portable\FileSpec.pm">
+      <PackagePath>exiftool_files\lib\Portable\FileSpec.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Portable\HomeDir.pm">
+      <PackagePath>exiftool_files\lib\Portable\HomeDir.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Portable\LoadYaml.pm">
+      <PackagePath>exiftool_files\lib\Portable\LoadYaml.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Portable\minicpan.pm">
+      <PackagePath>exiftool_files\lib\Portable\minicpan.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\POSIX.pm">
+      <PackagePath>exiftool_files\lib\POSIX.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\re.pm">
+      <PackagePath>exiftool_files\lib\re.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Scalar\Util.pm">
+      <PackagePath>exiftool_files\lib\Scalar\Util.pm</PackagePath>
+      <Modified>2020-12-18T16:58:12.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\SelectSaver.pm">
+      <PackagePath>exiftool_files\lib\SelectSaver.pm</PackagePath>
+      <Modified>2020-12-18T16:58:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Socket.pm">
+      <PackagePath>exiftool_files\lib\Socket.pm</PackagePath>
+      <Modified>2021-01-05T22:48:34.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Storable.pm">
+      <PackagePath>exiftool_files\lib\Storable.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\strict.pm">
+      <PackagePath>exiftool_files\lib\strict.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Symbol.pm">
+      <PackagePath>exiftool_files\lib\Symbol.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Base.pm">
+      <PackagePath>exiftool_files\lib\TAP\Base.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\Base.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\Base.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\Color.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\Color.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\Console.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\Console.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\Console\ParallelSession.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\Console\ParallelSession.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\Console\Session.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\Console\Session.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\File.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\File.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\File\Session.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\File\Session.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Formatter\Session.pm">
+      <PackagePath>exiftool_files\lib\TAP\Formatter\Session.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Harness.pm">
+      <PackagePath>exiftool_files\lib\TAP\Harness.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Harness\Beyond.pod">
+      <PackagePath>exiftool_files\lib\TAP\Harness\Beyond.pod</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Harness\Env.pm">
+      <PackagePath>exiftool_files\lib\TAP\Harness\Env.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Object.pm">
+      <PackagePath>exiftool_files\lib\TAP\Object.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Aggregator.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Aggregator.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Grammar.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Grammar.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Iterator.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Iterator.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\IteratorFactory.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\IteratorFactory.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Iterator\Array.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Iterator\Array.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Iterator\Process.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Iterator\Process.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Iterator\Stream.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Iterator\Stream.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Multiplexer.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Multiplexer.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\ResultFactory.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\ResultFactory.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\Bailout.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\Bailout.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\Comment.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\Comment.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\Plan.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\Plan.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\Pragma.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\Pragma.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\Test.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\Test.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\Unknown.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\Unknown.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\Version.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\Version.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Result\YAML.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Result\YAML.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Scheduler.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Scheduler.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Scheduler\Job.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Scheduler\Job.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Scheduler\Spinner.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Scheduler\Spinner.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\Source.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\Source.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\SourceHandler.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\SourceHandler.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\SourceHandler\Executable.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\SourceHandler\Executable.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\SourceHandler\File.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\SourceHandler\File.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\SourceHandler\Handle.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\SourceHandler\Handle.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\SourceHandler\Perl.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\SourceHandler\Perl.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\SourceHandler\RawTAP.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\SourceHandler\RawTAP.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\YAMLish\Reader.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\YAMLish\Reader.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\TAP\Parser\YAMLish\Writer.pm">
+      <PackagePath>exiftool_files\lib\TAP\Parser\YAMLish\Writer.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Term\Cap.pm">
+      <PackagePath>exiftool_files\lib\Term\Cap.pm</PackagePath>
+      <Modified>2020-12-18T16:58:12.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Builder.pm">
+      <PackagePath>exiftool_files\lib\Test\Builder.pm</PackagePath>
+      <Modified>2020-10-22T12:10:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Builder\Formatter.pm">
+      <PackagePath>exiftool_files\lib\Test\Builder\Formatter.pm</PackagePath>
+      <Modified>2020-10-22T12:10:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Builder\IO\Scalar.pm">
+      <PackagePath>exiftool_files\lib\Test\Builder\IO\Scalar.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Builder\Module.pm">
+      <PackagePath>exiftool_files\lib\Test\Builder\Module.pm</PackagePath>
+      <Modified>2020-10-22T12:10:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Builder\Tester.pm">
+      <PackagePath>exiftool_files\lib\Test\Builder\Tester.pm</PackagePath>
+      <Modified>2020-10-22T12:10:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Builder\Tester\Color.pm">
+      <PackagePath>exiftool_files\lib\Test\Builder\Tester\Color.pm</PackagePath>
+      <Modified>2020-10-22T12:10:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Builder\TodoDiag.pm">
+      <PackagePath>exiftool_files\lib\Test\Builder\TodoDiag.pm</PackagePath>
+      <Modified>2020-10-22T12:10:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Harness.pm">
+      <PackagePath>exiftool_files\lib\Test\Harness.pm</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\More.pm">
+      <PackagePath>exiftool_files\lib\Test\More.pm</PackagePath>
+      <Modified>2020-10-22T12:10:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Simple.pm">
+      <PackagePath>exiftool_files\lib\Test\Simple.pm</PackagePath>
+      <Modified>2020-10-22T12:10:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Tester.pm">
+      <PackagePath>exiftool_files\lib\Test\Tester.pm</PackagePath>
+      <Modified>2020-10-22T12:10:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Tester\Capture.pm">
+      <PackagePath>exiftool_files\lib\Test\Tester\Capture.pm</PackagePath>
+      <Modified>2020-10-22T12:10:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Tester\CaptureRunner.pm">
+      <PackagePath>exiftool_files\lib\Test\Tester\CaptureRunner.pm</PackagePath>
+      <Modified>2020-10-22T12:10:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Tester\Delegate.pm">
+      <PackagePath>exiftool_files\lib\Test\Tester\Delegate.pm</PackagePath>
+      <Modified>2020-10-22T12:10:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\Tutorial.pod">
+      <PackagePath>exiftool_files\lib\Test\Tutorial.pod</PackagePath>
+      <Modified>2019-10-25T05:18:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Test\use\ok.pm">
+      <PackagePath>exiftool_files\lib\Test\use\ok.pm</PackagePath>
+      <Modified>2020-10-22T12:10:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Text\ParseWords.pm">
+      <PackagePath>exiftool_files\lib\Text\ParseWords.pm</PackagePath>
+      <Modified>2019-10-25T05:18:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Tie\Handle.pm">
+      <PackagePath>exiftool_files\lib\Tie\Handle.pm</PackagePath>
+      <Modified>2020-12-18T16:58:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Tie\Hash.pm">
+      <PackagePath>exiftool_files\lib\Tie\Hash.pm</PackagePath>
+      <Modified>2020-12-18T16:58:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Tie\StdHandle.pm">
+      <PackagePath>exiftool_files\lib\Tie\StdHandle.pm</PackagePath>
+      <Modified>2020-12-18T16:58:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Time\HiRes.pm">
+      <PackagePath>exiftool_files\lib\Time\HiRes.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Time\Local.pm">
+      <PackagePath>exiftool_files\lib\Time\Local.pm</PackagePath>
+      <Modified>2020-01-27T08:33:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Time\Piece.pm">
+      <PackagePath>exiftool_files\lib\Time\Piece.pm</PackagePath>
+      <Modified>2020-12-18T16:58:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Time\Seconds.pm">
+      <PackagePath>exiftool_files\lib\Time\Seconds.pm</PackagePath>
+      <Modified>2020-12-18T16:58:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Unicode\GCString.pm">
+      <PackagePath>exiftool_files\lib\Unicode\GCString.pm</PackagePath>
+      <Modified>2018-12-29T11:15:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Unicode\LineBreak.pm">
+      <PackagePath>exiftool_files\lib\Unicode\LineBreak.pm</PackagePath>
+      <Modified>2023-06-26T05:44:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Unicode\LineBreak\Constants.pm">
+      <PackagePath>exiftool_files\lib\Unicode\LineBreak\Constants.pm</PackagePath>
+      <Modified>2023-06-26T05:44:02.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\UNIVERSAL.pm">
+      <PackagePath>exiftool_files\lib\UNIVERSAL.pm</PackagePath>
+      <Modified>2020-12-18T16:58:48.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\utf8.pm">
+      <PackagePath>exiftool_files\lib\utf8.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\vars.pm">
+      <PackagePath>exiftool_files\lib\vars.pm</PackagePath>
+      <Modified>2020-12-18T16:58:50.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\warnings.pm">
+      <PackagePath>exiftool_files\lib\warnings.pm</PackagePath>
+      <Modified>2020-12-18T17:04:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\warnings\register.pm">
+      <PackagePath>exiftool_files\lib\warnings\register.pm</PackagePath>
+      <Modified>2020-12-18T16:58:50.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Win32.pm">
+      <PackagePath>exiftool_files\lib\Win32.pm</PackagePath>
+      <Modified>2020-03-28T13:37:06.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Win32API\File.pm">
+      <PackagePath>exiftool_files\lib\Win32API\File.pm</PackagePath>
+      <Modified>2020-12-18T16:58:24.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Win32API\File\cFile.pc">
+      <PackagePath>exiftool_files\lib\Win32API\File\cFile.pc</PackagePath>
+      <Modified>2020-12-18T16:58:24.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Win32\API.pm">
+      <PackagePath>exiftool_files\lib\Win32\API.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Win32\API\Struct.pm">
+      <PackagePath>exiftool_files\lib\Win32\API\Struct.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Win32\API\Type.pm">
+      <PackagePath>exiftool_files\lib\Win32\API\Type.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\Win32\FindFile.pm">
+      <PackagePath>exiftool_files\lib\Win32\FindFile.pm</PackagePath>
+      <Modified>2023-06-26T00:43:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\lib\XSLoader.pm">
+      <PackagePath>exiftool_files\lib\XSLoader.pm</PackagePath>
+      <Modified>2021-01-24T21:07:28.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\LICENSE">
+      <PackagePath>exiftool_files\LICENSE</PackagePath>
+      <Modified>2024-06-13T23:20:22.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\Licenses_Strawberry_Perl.zip">
+      <PackagePath>exiftool_files\Licenses_Strawberry_Perl.zip</PackagePath>
+      <Modified>2023-06-26T03:33:58.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\perl.exe">
+      <PackagePath>exiftool_files\perl.exe</PackagePath>
+      <Modified>2021-01-24T21:06:58.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\perl532.dll">
+      <PackagePath>exiftool_files\perl532.dll</PackagePath>
+      <Modified>2021-01-24T21:07:50.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\readme_windows.txt">
+      <PackagePath>exiftool_files\readme_windows.txt</PackagePath>
+      <Modified>2024-10-22T22:07:12.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\exiftool_files\windows_exiftool.txt">
+      <PackagePath>exiftool_files\windows_exiftool.txt</PackagePath>
+      <Modified>2025-04-26T00:19:40.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\Microsoft.DiaSymReader.Native.amd64.dll">
+      <PackagePath>Microsoft.DiaSymReader.Native.amd64.dll</PackagePath>
+      <Modified>2024-11-27T04:18:14.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\System.IO.Compression.Native.dll">
+      <PackagePath>System.IO.Compression.Native.dll</PackagePath>
+      <Modified>2025-04-15T17:38:46.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\clretwrc.dll">
+      <PackagePath>clretwrc.dll</PackagePath>
+      <Modified>2025-04-15T17:28:14.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\clrgc.dll">
+      <PackagePath>clrgc.dll</PackagePath>
+      <Modified>2025-04-15T17:26:08.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\clrjit.dll">
+      <PackagePath>clrjit.dll</PackagePath>
+      <Modified>2025-04-15T17:25:36.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\coreclr.dll">
+      <PackagePath>coreclr.dll</PackagePath>
+      <Modified>2025-04-15T17:23:12.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\createdump.exe">
+      <PackagePath>createdump.exe</PackagePath>
+      <Modified>2025-04-15T17:28:12.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\hostfxr.dll">
+      <PackagePath>hostfxr.dll</PackagePath>
+      <Modified>2025-04-15T17:38:14.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\hostpolicy.dll">
+      <PackagePath>hostpolicy.dll</PackagePath>
+      <Modified>2025-04-15T17:38:16.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\mscordaccore.dll">
+      <PackagePath>mscordaccore.dll</PackagePath>
+      <Modified>2025-04-15T17:31:12.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\mscordaccore_amd64_amd64_8.0.1625.21506.dll">
+      <PackagePath>mscordaccore_amd64_amd64_8.0.1625.21506.dll</PackagePath>
+      <Modified>2025-04-15T17:31:12.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\mscordbi.dll">
+      <PackagePath>mscordbi.dll</PackagePath>
+      <Modified>2025-04-15T17:30:52.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\mscorrc.dll">
+      <PackagePath>mscorrc.dll</PackagePath>
+      <Modified>2025-04-15T17:28:20.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.netcore.app.runtime.win-x64\8.0.16\runtimes\win-x64\native\msquic.dll">
+      <PackagePath>msquic.dll</PackagePath>
+      <Modified>2025-03-03T22:23:18.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.web.webview2\1.0.2903.40\runtimes\win-x64\native\WebView2Loader.dll">
+      <PackagePath>WebView2Loader.dll</PackagePath>
+      <Modified>2024-11-10T08:57:38.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\runtimes\win-x64\native\Microsoft.Windows.ApplicationModel.Background.UniversalBGTask.dll">
+      <PackagePath>Microsoft.Windows.ApplicationModel.Background.UniversalBGTask.dll</PackagePath>
+      <Modified>2025-06-05T21:49:12.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\runtimes\win-x64\native\Microsoft.WindowsAppRuntime.Bootstrap.dll">
+      <PackagePath>Microsoft.WindowsAppRuntime.Bootstrap.dll</PackagePath>
+      <Modified>2025-06-05T21:49:12.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\microsoft.web.webview2\1.0.2903.40\runtimes\win-x64\native_uap\Microsoft.Web.WebView2.Core.dll">
+      <PackagePath>Microsoft.Web.WebView2.Core.dll</PackagePath>
+      <Modified>2024-11-10T08:58:00.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\linked\System.Collections.NonGeneric.dll">
+      <PackagePath>System.Collections.NonGeneric.dll</PackagePath>
+      <Modified>2025-06-10T22:37:34.847</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\linked\System.dll">
+      <PackagePath>System.dll</PackagePath>
+      <Modified>2025-06-10T22:37:34.952</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\CommunityToolkit.WinUI.UI.Controls.DataGrid.dll">
+      <PackagePath>CommunityToolkit.WinUI.UI.Controls.DataGrid.dll</PackagePath>
+      <Modified>2025-06-10T22:37:35.333</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\Microsoft.InteractiveExperiences.Projection.dll">
+      <PackagePath>Microsoft.InteractiveExperiences.Projection.dll</PackagePath>
+      <Modified>2025-06-10T22:37:35.474</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\Microsoft.WinUI.dll">
+      <PackagePath>Microsoft.WinUI.dll</PackagePath>
+      <Modified>2025-06-10T22:37:35.839</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\ExifToolApp.dll">
+      <PackagePath>ExifToolApp.dll</PackagePath>
+      <Modified>2025-06-10T22:37:35.997</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\Microsoft.Win32.Registry.dll">
+      <PackagePath>Microsoft.Win32.Registry.dll</PackagePath>
+      <Modified>2025-06-10T22:37:36.105</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Collections.Concurrent.dll">
+      <PackagePath>System.Collections.Concurrent.dll</PackagePath>
+      <Modified>2025-06-10T22:37:36.215</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Collections.Immutable.dll">
+      <PackagePath>System.Collections.Immutable.dll</PackagePath>
+      <Modified>2025-06-10T22:37:36.326</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Collections.dll">
+      <PackagePath>System.Collections.dll</PackagePath>
+      <Modified>2025-06-10T22:37:36.432</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.ComponentModel.Annotations.dll">
+      <PackagePath>System.ComponentModel.Annotations.dll</PackagePath>
+      <Modified>2025-06-10T22:37:36.543</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.ComponentModel.Primitives.dll">
+      <PackagePath>System.ComponentModel.Primitives.dll</PackagePath>
+      <Modified>2025-06-10T22:37:36.651</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.ComponentModel.TypeConverter.dll">
+      <PackagePath>System.ComponentModel.TypeConverter.dll</PackagePath>
+      <Modified>2025-06-10T22:37:36.767</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.ComponentModel.dll">
+      <PackagePath>System.ComponentModel.dll</PackagePath>
+      <Modified>2025-06-10T22:37:36.872</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Diagnostics.Process.dll">
+      <PackagePath>System.Diagnostics.Process.dll</PackagePath>
+      <Modified>2025-06-10T22:37:37.006</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Diagnostics.StackTrace.dll">
+      <PackagePath>System.Diagnostics.StackTrace.dll</PackagePath>
+      <Modified>2025-06-10T22:37:37.123</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.IO.Compression.dll">
+      <PackagePath>System.IO.Compression.dll</PackagePath>
+      <Modified>2025-06-10T22:37:37.236</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.IO.MemoryMappedFiles.dll">
+      <PackagePath>System.IO.MemoryMappedFiles.dll</PackagePath>
+      <Modified>2025-06-10T22:37:37.354</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Linq.Expressions.dll">
+      <PackagePath>System.Linq.Expressions.dll</PackagePath>
+      <Modified>2025-06-10T22:37:37.469</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Linq.dll">
+      <PackagePath>System.Linq.dll</PackagePath>
+      <Modified>2025-06-10T22:37:37.600</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.ObjectModel.dll">
+      <PackagePath>System.ObjectModel.dll</PackagePath>
+      <Modified>2025-06-10T22:37:37.736</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Private.CoreLib.dll">
+      <PackagePath>System.Private.CoreLib.dll</PackagePath>
+      <Modified>2025-06-10T22:37:39.058</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Private.Uri.dll">
+      <PackagePath>System.Private.Uri.dll</PackagePath>
+      <Modified>2025-06-10T22:37:39.248</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Reflection.Metadata.dll">
+      <PackagePath>System.Reflection.Metadata.dll</PackagePath>
+      <Modified>2025-06-10T22:37:39.410</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Runtime.InteropServices.dll">
+      <PackagePath>System.Runtime.InteropServices.dll</PackagePath>
+      <Modified>2025-06-10T22:37:39.540</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\System.Security.Cryptography.dll">
+      <PackagePath>System.Security.Cryptography.dll</PackagePath>
+      <Modified>2025-06-10T22:37:39.689</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\Microsoft.Windows.SDK.NET.dll">
+      <PackagePath>Microsoft.Windows.SDK.NET.dll</PackagePath>
+      <Modified>2025-06-10T22:37:39.915</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\R2R\WinRT.Runtime.dll">
+      <PackagePath>WinRT.Runtime.dll</PackagePath>
+      <Modified>2025-06-10T22:37:40.293</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\obj\x64\Release\net8.0-windows10.0.19041.0\win-x64\ExifToolApp.deps.json">
+      <PackagePath>ExifToolApp.deps.json</PackagePath>
+      <Modified>2025-06-10T22:37:40.366</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\.nuget\packages\communitytoolkit.winui.ui.controls.datagrid\7.1.2\lib\net5.0-windows10.0.18362\CommunityToolkit.WinUI.UI.Controls.DataGrid.pri">
+      <PackagePath>CommunityToolkit.WinUI.UI.Controls.DataGrid.pri</PackagePath>
+      <Modified>2021-11-18T21:49:46.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\Assets\LockScreenLogo.scale-200.png">
+      <PackagePath>Assets\LockScreenLogo.scale-200.png</PackagePath>
+      <Modified>2025-03-07T00:56:16.404</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\Assets\SplashScreen.scale-200.png">
+      <PackagePath>Assets\SplashScreen.scale-200.png</PackagePath>
+      <Modified>2025-03-07T00:56:16.404</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\Assets\Square150x150Logo.scale-200.png">
+      <PackagePath>Assets\Square150x150Logo.scale-200.png</PackagePath>
+      <Modified>2025-03-07T00:56:16.404</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\Assets\Square44x44Logo.scale-200.png">
+      <PackagePath>Assets\Square44x44Logo.scale-200.png</PackagePath>
+      <Modified>2025-03-07T00:56:16.404</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\Assets\Square44x44Logo.targetsize-24_altform-unplated.png">
+      <PackagePath>Assets\Square44x44Logo.targetsize-24_altform-unplated.png</PackagePath>
+      <Modified>2025-03-07T00:56:16.404</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\Assets\StoreLogo.png">
+      <PackagePath>Assets\StoreLogo.png</PackagePath>
+      <Modified>2025-03-07T00:56:16.419</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\7000040142\OneDrive - Sony\Desktop\ExifToolApp\Assets\Wide310x150Logo.scale-200.png">
+      <PackagePath>Assets\Wide310x150Logo.scale-200.png</PackagePath>
+      <Modified>2025-03-07T00:56:16.419</Modified>
+    </AppxPackagedFile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResolvedSDKReference Include="C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-x86\Microsoft.WindowsAppRuntime.1.7.msix">
+      <Name>Microsoft.WindowsAppRuntime.1.7</Name>
+      <Version>7000.522.1444.0</Version>
+      <Architecture>x86</Architecture>
+      <FrameworkIdentity>Name = Microsoft.WindowsAppRuntime.1.7, MinVersion = 7000.522.1444.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-x86\Microsoft.WindowsAppRuntime.1.7.msix</AppxLocation>
+      <MoreInfo>
+      </MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-x86\Microsoft.WindowsAppRuntime.1.7.msix">
+      <Name>Microsoft.WindowsAppRuntime.1.7</Name>
+      <Version>7000.522.1444.0</Version>
+      <Architecture>win32</Architecture>
+      <FrameworkIdentity>Name = Microsoft.WindowsAppRuntime.1.7, MinVersion = 7000.522.1444.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-x86\Microsoft.WindowsAppRuntime.1.7.msix</AppxLocation>
+      <MoreInfo>
+      </MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-x64\Microsoft.WindowsAppRuntime.1.7.msix">
+      <Name>Microsoft.WindowsAppRuntime.1.7</Name>
+      <Version>7000.522.1444.0</Version>
+      <Architecture>x64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.WindowsAppRuntime.1.7, MinVersion = 7000.522.1444.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-x64\Microsoft.WindowsAppRuntime.1.7.msix</AppxLocation>
+      <MoreInfo>
+      </MoreInfo>
+    </ResolvedSDKReference>
+    <ResolvedSDKReference Include="C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-arm64\Microsoft.WindowsAppRuntime.1.7.msix">
+      <Name>Microsoft.WindowsAppRuntime.1.7</Name>
+      <Version>7000.522.1444.0</Version>
+      <Architecture>arm64</Architecture>
+      <FrameworkIdentity>Name = Microsoft.WindowsAppRuntime.1.7, MinVersion = 7000.522.1444.0, Publisher = %27CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US%27</FrameworkIdentity>
+      <AppxLocation>C:\Users\7000040142\.nuget\packages\microsoft.windowsappsdk\1.7.250606001\buildTransitive\..\tools\MSIX\win10-arm64\Microsoft.WindowsAppRuntime.1.7.msix</AppxLocation>
+      <MoreInfo>
+      </MoreInfo>
+    </ResolvedSDKReference>
+  </ItemGroup>
+</Project>
