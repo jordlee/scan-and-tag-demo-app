@@ -1,0 +1,102 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+		<TargetPlatformMinVersion>10.0.17763.0</TargetPlatformMinVersion>
+		<RootNamespace>ExifToolApp</RootNamespace>
+
+		<!-- !!! IMPORTANT CHANGES FOR UNPACKAGED APP START HERE !!! -->
+
+		<!-- Set WindowsPackageType to 'None' to indicate an unpackaged application -->
+		<WindowsPackageType>None</WindowsPackageType>
+		<!-- Set AppxPackage to 'false' to disable MSIX packaging -->
+		<AppxPackage>false</AppxPackage>
+		<!-- Remove ApplicationManifest as it's typically for packaged apps.
+         If you need a custom manifest for unpackaged, you would include it differently. -->
+		<!-- <ApplicationManifest>app.manifest</ApplicationManifest> -->
+
+		<!-- Disable MSIX tooling features -->
+		<EnableMsixTooling>false</EnableMsixTooling>
+
+		<!-- !!! IMPORTANT CHANGES FOR UNPACKAGED APP END HERE !!! -->
+
+		<Platforms>x86;x64;ARM64</Platforms>
+		<RuntimeIdentifiers>win-x86;win-x64;win-arm64</RuntimeIdentifiers>
+		<!-- PublishProfile is for packaged apps, remove or adjust if not needed -->
+		<!-- <PublishProfile>win-$(Platform).pubxml</PublishProfile> -->
+		<UseWinUI>true</UseWinUI>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Remove="exiftool.exe" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<!-- Keep exiftool.exe content inclusion as it's a necessary dependency -->
+		<Content Include="exiftool.exe">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</Content>
+		<Content Include="exiftool_files\**\*">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+			<Link>exiftool_files\%(RecursiveDir)%(FileName)%(Extension)</Link>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+		<!-- Remove MSIX specific assets as they are not used in unpackaged apps -->
+		<!--
+    <Content Include="Assets\SplashScreen.scale-200.png" />
+    <Content Include="Assets\LockScreenLogo.scale-200.png" />
+    <Content Include="Assets\Square150x150Logo.scale-200.png" />
+    <Content Include="Assets\Square44x44Logo.scale-200.png" />
+    <Content Include="Assets\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="Assets\StoreLogo.png" />
+    <Content Include="Assets\Wide310x150Logo.scale-200.png" />
+    -->
+		<!-- If exiftool.exe was duplicated here, ensure it's only included once. -->
+		<!-- <Content Include="exiftool.exe">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content> -->
+	</ItemGroup>
+
+	<!-- Remove the Manifest inclusion as it's tied to MSIX packaging -->
+	<!--
+  <ItemGroup>
+    <Manifest Include="$(ApplicationManifest)" />
+  </ItemGroup>
+  -->
+
+	<!-- Remove MSIX-specific ProjectCapability -->
+	<!--
+  <ItemGroup Condition="'$(DisableMsixProjectCapabilityAddedByProject)'!='true' and '$(EnableMsixTooling)'=='true'">
+    <ProjectCapability Include="Msix" />
+  </ItemGroup>
+  -->
+
+	<ItemGroup>
+		<PackageReference Include="CommunityToolkit.WinUI.UI.Controls.DataGrid" Version="7.1.2" />
+		<!-- These are essential for WinUI regardless of packaging type -->
+		<PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.26100.4188" />
+		<PackageReference Include="Microsoft.WindowsAppSDK" Version="1.7.250606001" />
+	</ItemGroup>
+	<ItemGroup>
+		<Folder Include="Assets\Jpeg\" />
+	</ItemGroup>
+
+	<!-- Remove MSIX-specific HasPackageAndPublishMenu property -->
+	<!--
+  <PropertyGroup Condition="'$(DisableHasPackageAndPublishMenuAddedByProject)'!='true' and '$(EnableMsixTooling)'=='true'">
+    <HasPackageAndPublishMenu>true</HasPackageAndPublishMenu>
+  </PropertyGroup>
+  -->
+
+	<!-- Publish Properties -->
+	<PropertyGroup>
+		<!-- These properties remain relevant for self-contained deployment of unpackaged apps -->
+		<PublishReadyToRun Condition="'$(Configuration)' == 'Debug'">False</PublishReadyToRun>
+		<PublishReadyToRun Condition="'$(Configuration)' != 'Debug'">True</PublishReadyToRun>
+		<PublishTrimmed Condition="'$(Configuration)' == 'Debug'">False</PublishTrimmed>
+		<PublishTrimmed Condition="'$(Configuration)' != 'Debug'">True</PublishTrimmed>
+	</PropertyGroup>
+</Project>

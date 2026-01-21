@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ExifToolApp (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ExifToolApp (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
