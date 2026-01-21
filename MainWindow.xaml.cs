@@ -93,7 +93,7 @@ namespace ExifToolApp
             picker.FileTypeFilter.Add(".jpg");
             picker.FileTypeFilter.Add(".jpeg");
             picker.FileTypeFilter.Add(".png");
-            // Add more filters if your DSC files are other types (e.g., .ARW for Sony RAW)
+            picker.FileTypeFilter.Add(".arw"); // Sony RAW files
 
             // Get the current window's handle for the picker (essential for WinUI 3)
             IntPtr hwnd = WindowNative.GetWindowHandle(this);
@@ -183,10 +183,11 @@ namespace ExifToolApp
                 {
                     if (!file.Name.StartsWith("DSC", StringComparison.OrdinalIgnoreCase) &&
                         !file.Name.EndsWith(".jpg", StringComparison.OrdinalIgnoreCase) &&
-                        !file.Name.EndsWith(".jpeg", StringComparison.OrdinalIgnoreCase))
+                        !file.Name.EndsWith(".jpeg", StringComparison.OrdinalIgnoreCase) &&
+                        !file.Name.EndsWith(".arw", StringComparison.OrdinalIgnoreCase))
                     {
-                        OutputTextBox.Text += $"Skipping non-DSC JPG/JPEG file: {file.Name}\n";
-                        Debug.WriteLine($"DEBUG: Skipping file (not DSC or JPG/JPEG): {file.Name}");
+                        OutputTextBox.Text += $"Skipping non-DSC JPG/JPEG/ARW file: {file.Name}\n";
+                        Debug.WriteLine($"DEBUG: Skipping file (not DSC or JPG/JPEG/ARW): {file.Name}");
                         continue; // Do not copy if skipped
                     }
 
@@ -204,7 +205,7 @@ namespace ExifToolApp
 
             if (copiedCount == 0) // Check copiedCount, not selectedFiles.Count, as files might have been skipped
             {
-                OutputTextBox.Text = "No suitable DSC JPG/JPEG files were copied to the Jpeg folder for processing. Please select DSC JPG/JPEG files.";
+                OutputTextBox.Text = "No suitable DSC JPG/JPEG/ARW files were copied to the Jpeg folder for processing. Please select DSC JPG/JPEG/ARW files.";
                 Debug.WriteLine("DEBUG: No files copied, exiting ExtractImageIDs_Click.");
                 ResetProgressAndTimer(stopwatch); // Reset UI
                 return;
